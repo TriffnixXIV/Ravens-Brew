@@ -1,4 +1,7 @@
 ### v0.9.6
+#### [[Martial Training]]
+- removed _Intuitive Parry_ due to overlap with the Monk.
+- changed _Guardian_ to use your reach instead of a fixed 5 foot distance.
 #### [[Spell Check]]
 - rewritten the entire section.
 - changed Spell checks to only be rolled on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.

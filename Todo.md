@@ -10,6 +10,7 @@
 - add more [[Overcasting]] examples: Reactions & multi-Overcasting.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add links to the new spell mechanics to spells that use them. Be more generous with links generally.
+- add Sussur weapons to inflict Weavestrain and silence.
 - add training features with level requirements?
 - add training features that give more Reactions or interact with Surge Dice?
 - balance watchlist: _Limitbreaker_, _Money Shot_, _Cheapskate_, _Jack Up_.

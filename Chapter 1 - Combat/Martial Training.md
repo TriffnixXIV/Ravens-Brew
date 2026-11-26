@@ -58,7 +58,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 **_Great Weapon Fighting_**: When you roll damage for an attack you make with a Melee Weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The Weapon must have the Two-Handed or Versatile property to gain this benefit.
 
-**_Guardian_**: Immediately after a creature within 5 feet of you takes the Disengage action or hits a target other than you with an attack, you can make a melee Opportunity Attack against that creature.
+**_Guardian_**: Immediately after a creature within your reach takes the Disengage action or hits a target other than you with an attack, you can make a melee Opportunity Attack against that creature.
 
 **_Halt_**: When you hit a creature with an Opportunity Attack, the creature's Speed becomes 0 for the rest of the current turn.
 
@@ -168,8 +168,6 @@ If you remain inside an area of effect that required another saving throw, make 
 **_Cross-parry_**: Requires Proficiency in [[Parrying]]. If you are wielding more than one melee Weapon, you can [[Parrying|parry]] using multiple of those Weapons at once. If the [[Parrying|parry]] is successful, reduce the attacks damage by the sum of the [[Parrying|Parrying Powers]] of all used Weapons instead.
 
 **_Interception_**: When a creature you can see attacks another creature within your reach with a Melee Weapon, you can take a Reaction to [[Parrying|parry]] that attack, potentially reducing the damage the target creature takes.
-
-**_Intuitive Parry_**: You gain a bonus to your [[Parrying]] checks equal to your Wisdom modifier (at least 1).
 
 **_Parrying Adept_**: You gain Proficiency in [[Parrying]].
 
