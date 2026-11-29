@@ -130,13 +130,13 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 - When you succeed on an [[Overcasting|Overcast]] save, the [[Overcasting|Overcast]] damage you take is halved.
 - [[Overcasting|Overcast]] damage you take no longer ignores your Resistances and Immunities.
 
-**_Everyone's Problem_**: When you take [[Overcasting|Overcast]] damage, creatures within 10 feet of you have to make a Constitution saving throw against 10 or half the [[Overcasting|Overcast]] damage, whichever is higher. On a failure, they take Necrotic damage equal to half the [[Overcasting|Overcast]] damage.
+**_Everyone's Problem_**: When you take [[Overcasting|Overcast]] damage, creatures within 10 feet of you have to make a Constitution saving throw against 10 or half the [[Overcasting|Overcast]] damage, whichever is higher. On a failure, they take damage equal to half the [[Overcasting|Overcast]] damage, sharing the same damage type.
 
 **_Hardened Conduits_**: You gain a bonus to your [[Overcasting|Overcast]] saves equal to your Constitution modifier (at least 1).
 
 **_Limitbreaker_**: Requires _By Any Means_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
 
-**_Transmuted Retaliation_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, Radiant or Thunder. When you [[Overcasting|Overcast]], the [[Overcasting|Overcast]] damage you take is of the damage type you chose.
+**_Transmuted Retaliation_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, Radiant or Thunder. When you [[Overcasting|Overcast]], the [[Overcasting|Overcast]] damage is of the damage type you chose.
 ### Spellcasting Focus Features
 **_Beyond Matter_**: When casting spells that have material components that are neither consumed nor specify a cost, you can ignore the material components as if you were using a [[Spellcasting Focus]] or a Component Pouch.
 
