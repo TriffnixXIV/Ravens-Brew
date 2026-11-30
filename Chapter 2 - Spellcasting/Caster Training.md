@@ -27,7 +27,7 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 
 **_Insistence_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you add a bonus of 1 to the checks total for every 3 [[Spell Points]] you've spent on the corresponding spellcast.
 
-**_Jack Up_**: When you cast a spell, it is automatically upcast by one [[Spell Points|Spell Point]] for every 4 your [[Spell Check|Spell check]] exceeds 8 by for free.
+**_Jack Up_**: When you cast a spell, roll a Spell check if you don't automatically roll one by doing so. The spell is automatically upcast by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
 
 **_Keen Gestures_**: Choose a number of spells equal to your Caster Proficiency Bonus that require somatic components. When you roll a [[Spell Check|Spell check]] for one of those spells and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you gain a bonus to your [[Spell Check|Spell check]] equal to your Dexterity modifier (at least 1). Whenever your Caster Proficiency Bonus increases later, you can choose an additional spell to add to this feature.
 
@@ -152,7 +152,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different f
 
 _Repeatable_: You can pick this feature multiple times, but only for different kinds of [[Spellcasting Focus]].
 
-**_Hyperfocus_**: As a Bonus Action, you can give yourself Advantage on your [[Spell check|Spell checks]] for spells from schools that two of the [[Spellcasting Focus|Spellcasting Foci]] you are using are associated with until the start of your next turn. You can use this feature only if you haven't moved during this turn, and after you use it, your Speed is 0 until the start of your next turn.
+**_Hyperfocus_**: As a Bonus Action, you can give yourself Advantage on your [[Spell check|Spell checks]] for spells from schools that two different [[Spellcasting Focus|Spellcasting Foci]] you are using are associated with until the start of your next turn. You can use this feature only if you haven't moved during this turn, and after you use it, your Speed is 0 until the start of your next turn.
 
 **_Improvised Focus_**: As an action, you can touch any object that isn't a [[Spellcasting Focus]] for you to turn it into a [[Spellcasting Focus]] for you. When you use this [[Spellcasting Focus]], it is now associated with one spell school of your choice. This association remains until you use this action again.
 
