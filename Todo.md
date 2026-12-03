@@ -18,3 +18,4 @@
 	- limit _Cheapskate_ to damaging spells?
 - revert cheaper single-target upcasting?
 	- make AoE upcasting more expensive?
+- do something about saving throw scaling issues?
