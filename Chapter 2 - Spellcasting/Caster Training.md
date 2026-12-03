@@ -37,6 +37,8 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 
 **_Money Shot_**: Requires _Emphasis_. When you roll a Spell check, you can gain 1 Exhaustion level or 1 [[Conditions#Weavestrain|Weavestrain]] level to turn the roll on the d20 into a 20. This can make the [[Spell Check|Spell check]] score a Critical Hit. Once per Long Rest, you can use this feature without gaining Exhaustion or [[Conditions#Weavestrain|Weavestrain]].
 
+If you are immune to Exhaustion, you must gain Weavestrain instead.
+
 **_Reliable Casting_**: Incompatible with _Volatile Casting_. Choose a spell school. When you make a [[Spell Check|Spell check]] to cast a spell of that school, you can treat a roll of 7 or lower on the d20 as an 8.
 
 _Repeatable_: You can pick this feature multiple times, but only for different spell schools.
@@ -135,6 +137,8 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 **_Hardened Conduits_**: You gain a bonus to your [[Overcasting|Overcast]] saves equal to your Constitution modifier (at least 1).
 
 **_Limitbreaker_**: Requires _By Any Means_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
+
+If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the Overcast damage you took.
 
 **_Transmuted Retaliation_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, Radiant or Thunder. When you [[Overcasting|Overcast]], the [[Overcasting|Overcast]] damage is of the damage type you chose.
 ### Spellcasting Focus Features
