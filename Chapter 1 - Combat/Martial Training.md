@@ -82,7 +82,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 **_Prey on the Vulnerable_**: If a creature that you can see and that is within your Melee range receives the Incapacitated condition, you can take a Reaction to make a Melee Weapon attack against that creature.
 
-**_Puncture_**: When you hit a creature with a Weapon attack that deals Piercing damage, you add one of the dice to the dice pool an additional time and ignore the lowest die result.
+**_Puncture_**: When you roll damage for a Weapon attack that deals Piercing damage, you add one of the dice to the dice pool an additional time and ignore the lowest die result.
 
 **_Push_**: When you hit with an attack using a Weapon without the Light property that deals Bludgeoning damage, you can push the target up to 10 feet straight away from you to an unoccupied space if it is no more than one size larger than you.
 

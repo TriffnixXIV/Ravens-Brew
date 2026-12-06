@@ -23,6 +23,12 @@ Some magical effects can be found combined with other effects. For example, +1 W
 When a magical item has one of the following prefixes, this prefix is put in front of the usual name of the item and the effect is added to the item accordingly. For example, an Arrow of Slaying with the _Silent_ prefix thus becomes the Silent Arrow of Slaying, combining the effects.
 
 Consider replacing usual +X Weapons and ammunition with Weapons or ammunition with added prefixes to increase magical item variety and support specialization across characters. Also, feel free to create more prefixes.
+#### Adamantine ...
+_Uncommon Melee Weapon or Piece of Ammunition_
+
+This weapon or piece of ammunition is made of adamantine, one of the hardest substances in existence. It has the following benefits:
+- Whenever it hits a Construct, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
+- Whenever it hits an object, the hit is a Critical Hit.
 #### Guiding ...
 _Uncommon Weapon_
 
@@ -39,6 +45,10 @@ This Weapon has an additional bonus to its Parrying Power of +10.
 _Uncommon Melee Weapon or Piece of Ammunition_
 
 Attacks made with this Weapon or piece of ammunition can't be perceived through sound.
+#### Silvered ...
+_Common Weapon_
+
+An alchemical process has bonded silver to this magic weapon. Whenever it hits a creature that is shape-shifted, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
 #### Wounding ...
 _Rare Melee Weapon or Piece of Ammunitition_
 
@@ -48,7 +58,7 @@ Given the changes to [[Shields]] in this ruleset, they are in dire need of new m
 #### Shield, +2, +4 or +6
 _Uncommon (+2), Rare (+4) or Very Rare (+6) Shield (any)_
 
-While holding this Shield you have an additional bonus to Blocking checks with it as determined by this Shield's rarity.
+While holding this Shield, you have an additional bonus to Blocking checks with it as determined by this Shield's rarity.
 #### Sturdy Buckler
 _Uncommon (+2), Rare (+5) or Very Rare (+10) Buckler_
 
