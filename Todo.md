@@ -4,8 +4,6 @@
 	- reflavour Part 1 to center more around defence?
 	- move Aimed Strikes and Contests to Part 3?
 - add illustrations (find artist).
-- change silver and adamantine weapons.
-	- similar to Savage Attacker?
 - make wound saves fail more quickly and scale more intuitively.
 - add a spell/feature or two that use Temporary Spell Points.
 - add more [[Overcasting]] examples: Reactions & multi-Overcasting.

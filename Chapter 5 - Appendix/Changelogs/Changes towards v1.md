@@ -20,6 +20,8 @@
 - changed the Wizard's new _Weavebond_ feature to give _Temporary Spell Points_ instead of making the casting cheaper.
 #### [[Conditions]]
 - changed [[Conditions#Weavestrain|Weavestrain]] to be phrased more like Exhaustion. Also made a single level be more potent. Changed _Aura of Amplification_ accordingly.
+#### [[Magic Items]]
+- added changes to _Silvered Weapons_ and _Adamantine Weapons_.
 ### v0.9.5
 #### General
 - reworded and added a few introductions.
