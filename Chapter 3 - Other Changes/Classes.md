@@ -157,7 +157,7 @@ This may, for example, express your patrons limited willingness to offer their p
 **_Level 1 - Wizard Training (new)_**: You receive one additional [[Caster Training]] feature, and another one at Wizard level 3.
 
 **_Level 5 - Arcane Surge (new)_**: Choose one of the following [[Surge Dice|Surge Die]] features:
-- _Weavebond_: When casting a spell that costs at least 9 Spell Points, you can spend one Surge Die to draw upon remnant strands of the weave and reduce the Spell Point cost by the roll.
+- _Weavebond_: When casting a spell that costs at least 9 [[Spell Points]], you can spend one Surge Die to maintain access to a remnant strand of the weave, giving you a number of [[Spell Points#Temporary Spell Points|Temporary Spell Points]] equal to the roll until the end of your next turn.
 - _Attention_: You can spend Surge Dice to add the roll to your Concentration checks.
 #### Abjurer
 **_Level 3 - Arcane Ward_**: Instead of depending on the use of a spell slot, the Arcane Ward now depends on the use of Spell Points. Whenever you cast an Abjuration spell with Spell Points, the ward regains a number of Hit Points equal to the number of Spell Points spent.

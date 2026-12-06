@@ -2,6 +2,8 @@
 #### [[Martial Training]]
 - removed _Intuitive Parry_ due to overlap with the Monk.
 - changed _Guardian_ to use your reach instead of a fixed 5 foot distance.
+#### [[Spell Points]]
+- added _Temporary Spell Points_, in parallel to Temporary Hit Points.
 #### [[Spell Check]]
 - rewritten the entire section.
 - changed Spell checks to only be rolled on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
@@ -14,6 +16,8 @@
 - changed _Money Shot_ to one free use per Long Rest. Otherwise, using it gives 1 Exhaustion level or 3 Weavestrain stacks now. Made it require _Emphasis_ and moved it to the Spell check feature section.
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
 - changed _Hyperfocus_ to cost action economy and movement.
+#### [[Classes]]
+- changed the Wizard's new _Weavebond_ feature to give _Temporary Spell Points_ instead of making the casting cheaper.
 #### [[Conditions]]
 - changed [[Conditions#Weavestrain|Weavestrain]] to be phrased more like Exhaustion. Also made a single level be more potent. Changed _Aura of Amplification_ accordingly.
 ### v0.9.5

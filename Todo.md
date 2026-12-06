@@ -7,6 +7,7 @@
 - change silver and adamantine weapons.
 	- similar to Savage Attacker?
 - make wound saves fail more quickly and scale more intuitively.
+- add a spell/feature or two that use Temporary Spell Points.
 - add more [[Overcasting]] examples: Reactions & multi-Overcasting.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add links to the new spell mechanics to spells that use them. Be more generous with links generally.
