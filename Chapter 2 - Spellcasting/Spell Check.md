@@ -4,7 +4,7 @@ To more neatly integrate spellcasting with contests, Spell checks are introduced
 
 **_Spell Check Proficiency_**: If you have the _Acuity_ [[Caster Training#Spell Check Features|feature]], you can add your Caster Proficiency Bonus to some Spell checks, otherwise, they are rolled without adding any Proficiency Bonus.
 
-**_Spell Checks During Absence_**: When a Spell Check for a spell is required of a caster that is dead or absent, the check is rolled by the DM, using the modifiers the caster would've had at the time of casting the spell. Whether a caster counts as absent is left up to the DM, though if the caster is played by another player, a consensus should be found.
+**_Spell Checks During Absence_**: When a Spell check for a spell is required of a caster that is dead or absent, the check is rolled by the DM, using the modifiers the caster would've had at the time of casting the spell. Whether a caster counts as absent is left up to the DM, though if the caster is played by another player, a consensus should be found.
 ### Spell Attacks
 For spell attacks, turning them into a contestable Spell check is quite straight forward, as attacks can already be contested through defensive Reactions. To streamline this, spell attack rolls are now defined as both a Spell check and an attack roll.
 
@@ -18,7 +18,7 @@ When one of your spells is faced with antimagical effects such as a _[[Spells#Co
 ### Magic Items
 Magic Items that previously gave a bonus to spell attack rolls and/or to the spell save DC now give that same bonus to Spell checks.
 ### Examples
-The great Evoker Florb uses a Staff as a Spellcasting Focus to cast _Fireball_. As multiple targets now roll a saving throw, Florb makes a Spell check, rolling a D20 Test without Disadvantage, because their Staff focuses Evocation spells such as _Fireball_. They roll a 13 and add their Intelligence modifier of +4 for a total of 17, which is now the DC of the targets Dexterity saving throw.
+The great Evoker Florb uses a Staff as a [[Spellcasting Focus]] to cast _Fireball_. As multiple targets now roll a saving throw, Florb makes a Spell check, rolling a D20 Test without Disadvantage, because their Staff focuses Evocation spells such as _Fireball_. They roll a 13 and add their Intelligence modifier of +4 for a total of 17, which is now the DC of the targets Dexterity saving throw.
 
 Next round, Florb casts _Fire Bolt_. They roll their Spell check, adding their Intelligence modifier as before, for a total of 14. Thus, they hit their target if it has a Hit DC of 14 or lower, and if the target wants to reactively defend against the attack, they have to beat this 14.
 

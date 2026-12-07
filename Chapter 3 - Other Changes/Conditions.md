@@ -14,7 +14,7 @@ While you have the Invisible condition, you experience the following effects:
 ### Weavestrain
 While you have the Weavestrain condition, you experience the following effects:
 - _Weavestrain Levels_: This condition is cumulative. Each time you receive it, you gain 1 Weavestrain level. There is no limit to this condition.
-- _Casting Limit Reduction_: Your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3 times your Weavestrain level. If your Casting Limit is reduced to below 0, you also have to [[Overcasting|Overcast]] when using Cantrips, and [[Sunken Spells & Depthcasting|Depthcasting]] only upcasts by as many [[Spell Points]] as are needed to reach the Casting Limit.
+- _Casting Limit Reduction_: Your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3 times your Weavestrain level. If your [[Spell Limits#Casting Limit|Casting Limit]] is reduced to below 0, you also have to [[Overcasting|Overcast]] when using Cantrips, and [[Sunken Spells & Depthcasting|Depthcasting]] only upcasts by as many [[Spell Points]] as are needed to reach the [[Spell Limits#Casting Limit|Casting Limit]].
 - _Removing Weavestrain Levels_: Finishing a Short Rest removes one of your Weavestrain levels. Finishing a Long Rest removes a number of Weavestrain levels equal to your Caster Proficiency Bonus.
 ### Wounded
 A Wounded body part is more difficult to use. D20 Tests that rely on that body part are rolled with Disadvantage. If a body part is Wounded and receives another wound, it becomes Disabled instead.

@@ -26,18 +26,18 @@ There should be an equivalent to each Weapon Mastery Property and each Fighting 
 ### Caster Stuff
 If you are a spellcaster, also follow these steps. Note your total spellcaster level.
 
-**_[[Spell Points]] and [[Spell Limits]]_**: You now use Spell Points and Spell Limits instead of spell slots. You have a Spell Point maximum equal to six times your spellcaster level, and Spell Limits of 3 at level 1, increasing by 3 every two levels afterwards. On the levels inbetween, you can interpolate the Spell Limits linearly.
+**_[[Spell Points]] and [[Spell Limits]]_**: You now use [[Spell Points]] and [[Spell Limits]] instead of spell slots. You have a [[Spell Points|Spell Point]] maximum equal to six times your spellcaster level, and [[Spell Limits]] of 3 at level 1, increasing by 3 every two levels afterwards. On the levels inbetween, you can interpolate the [[Spell Limits]] linearly.
 
-**_[[Spellcasting Focus]]_**: Check each Spellcasting Focus you own. Each one is now associated with a number of spell schools, as described in their chapter. Note these schools.
+**_[[Spellcasting Focus]]_**: Check each [[Spellcasting Focus]] you own. Each one is now associated with a number of spell schools, as described in their chapter. Note these schools.
 
 **_[[Caster Training]]_**: As noted in the paragraph on Training features above, you have access to a number of Training features equal to your Proficiency Bonus, shared between [[Martial Training]] features and [[Caster Training]] features, and you might receive additional Training from your [[Classes|class]].
 #### Spells
 Go through your spells. Do the following for each:
 
-**_[[Spell Check|Spell checks]]_**: Note the bonus you have on the Spell check you now roll when casting it. The bonus is equal to the relevant spellcasting ability modifier.
+**_[[Spell Check|Spell checks]]_**: Note the bonus you have on the [[Spell Check|Spell check]] you now roll when casting it. The bonus is equal to the relevant spellcasting ability modifier.
 
-**_[[Spellcasting Focus]]_**: Note whether you have a Spellcasting Focus that is associated with the school of the spell. If you do not use one such Spellcasting Focus to cast the spell, you roll the Spell checks with Disadvantage.
+**_[[Spellcasting Focus]]_**: Note whether you have a [[Spellcasting Focus]] that is associated with the school of the spell. If you do not use one such [[Spellcasting Focus]] to cast the spell, you roll the [[Spell Check|Spell checks]] with Disadvantage.
 
-**_Spell Point Cost_**: Note how many Spell Points it costs. The Spell Point cost is equal to three times the spells level.
+**_Spell Point Cost_**: Note how many [[Spell Points]] it costs. The [[Spell Points|Spell Point]] cost is equal to three times the spells level.
 
 **_[[Spells|Spell Changes]]_**: Check whether the spell was changed. Most changes were made to spells that interact with [[Spells#Reworked Spells - Defence|defence]] or work [[Spells#Reworked Spells - Spell checks|against other spells]], otherwise, many offensive spells had their [[Spells#Spells with adjusted Upcasting|upcasting changed]].

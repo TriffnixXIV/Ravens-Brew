@@ -5,10 +5,9 @@
 	- move Aimed Strikes and Contests to Part 3?
 - add illustrations (find artist).
 - make wound saves fail more quickly and scale more intuitively.
-- add a spell/feature or two that use Temporary Spell Points.
+- add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 - add more [[Overcasting]] examples: Reactions & multi-Overcasting.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
-- add links to the new spell mechanics to spells that use them. Be more generous with links generally.
 - add [[Armour#Armour Pieces|Armour piece]] pricing examples.
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?

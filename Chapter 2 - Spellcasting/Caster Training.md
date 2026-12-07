@@ -27,7 +27,7 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 
 **_Insistence_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you add a bonus of 1 to the checks total for every 3 [[Spell Points]] you've spent on the corresponding spellcast.
 
-**_Jack Up_**: When you cast a spell, roll a Spell check if you don't automatically roll one by doing so. The spell is automatically upcast by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
+**_Jack Up_**: When you cast a spell, roll a [[Spell Check|Spell check]] if you don't automatically roll one by doing so. The spell is automatically upcast by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
 
 **_Keen Gestures_**: Choose a number of spells equal to your Caster Proficiency Bonus that require somatic components. When you roll a [[Spell Check|Spell check]] for one of those spells and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you gain a bonus to your [[Spell Check|Spell check]] equal to your Dexterity modifier (at least 1). Whenever your Caster Proficiency Bonus increases later, you can choose an additional spell to add to this feature.
 
@@ -35,9 +35,9 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 - You roll [[Spell Check|Spell checks]] for spells that consume a material component with a specified cost with Advantage.
 - After rolling a [[Spell Check|Spell check]] for a spell that requires but doesn't consume a material component with a specified cost, you can make the spell consume the material component to reroll the [[Spell Check|Spell check]] with Advantage.
 
-**_Money Shot_**: Requires _Emphasis_. When you roll a Spell check, you can gain 1 Exhaustion level or 1 [[Conditions#Weavestrain|Weavestrain]] level to turn the roll on the d20 into a 20. This can make the [[Spell Check|Spell check]] score a Critical Hit. Once per Long Rest, you can use this feature without gaining Exhaustion or [[Conditions#Weavestrain|Weavestrain]].
+**_Money Shot_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you can gain 1 Exhaustion level or 1 [[Conditions#Weavestrain|Weavestrain]] level to turn the roll on the d20 into a 20. This can make the [[Spell Check|Spell check]] score a Critical Hit. Once per Long Rest, you can use this feature without gaining Exhaustion or [[Conditions#Weavestrain|Weavestrain]].
 
-If you are immune to Exhaustion, you must gain Weavestrain instead.
+If you are immune to Exhaustion, you must gain [[Conditions#Weavestrain|Weavestrain]] instead.
 
 **_Reliable Casting_**: Incompatible with _Volatile Casting_. Choose a spell school. When you make a [[Spell Check|Spell check]] to cast a spell of that school, you can treat a roll of 7 or lower on the d20 as an 8.
 
@@ -103,7 +103,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 **_Wounding Effect_**: When you damage a target through a spell that required a Dexterity or Constitution saving throw and the target failed that saving throw by 10 or more, one of the targets body parts of your choice that is no more than three size categories smaller than the target is [[Conditions#Wounded|wounded]].
 ### Spell Point & Spell Limit Features
 **_Cheapskate_**: Choose one of your spells. When your Spellcaster level exceeds its [[Spell Points|Spell Point]] cost, its cost is reduced by your Caster Proficiency Bonus. The following rules also apply:
-- _Restraint_: Your Spell Point maximum decreases by your Spellcaster level.
+- _Restraint_: Your [[Spell Points|Spell Point]] maximum decreases by your Spellcaster level.
 - _Depthcasting_: If the casting cost is reduced to below 0 this way, the rules for [[Sunken Spells & Depthcasting]] apply.
 - _Impermanence_: If you reduce the cost of a spell that restores Hit Points to 1 [[Spell Points|Spell Point]] or less, it only gives Temporary Hit Points when cast at reduced cost. Similarly, if you reduce the cost of a spell that permanently creates something to 1 [[Spell Points|Spell Point]] or less, the creation becomes temporary, too. In both cases, the effects vanish as soon as you cast the spell for 1 [[Spell Points|Spell Point]] or less again. If those spells are upcast to cost at least 2 [[Spell Points]], their effects return to normal.
 - _Example_: If you apply this feature to _Cure Wounds_ with a Caster Proficiency Bonus of +3, you can cast it for free to give the target 2d8+mod Temporary Hit Points, or upcast it by 3 [[Spell Points]], spending 3 [[Spell Points]] in total to restore the 4d8+mod Hit Points that would usually cost 6 [[Spell Points]].
@@ -121,7 +121,7 @@ _Repeatable_: You can pick this feature multiple times.
 
 **_Recast_**: When you cast a spell that you've already cast since the start of your last turn, the casting cost is halved.
 
-**_Trash Becomes Treasure_**: Your spells with a [[Spell Points|Spell Point]] cost of 0 or less have their cost reduced by your Caster Proficiency Bonus. Additionally, your Casting Limit is reduced by 3.
+**_Trash Becomes Treasure_**: Your spells with a [[Spell Points|Spell Point]] cost of 0 or less have their cost reduced by your Caster Proficiency Bonus. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
 
 The rules for [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthcasting]] apply.
 
@@ -139,7 +139,7 @@ The rules for [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthc
 
 **_Limitbreaker_**: Requires _By Any Means_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
 
-If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the Overcast damage you took.
+If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the [[Overcasting|Overcast]] damage you took.
 
 **_Transmuted Retaliation_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, Radiant or Thunder. When you [[Overcasting|Overcast]], the [[Overcasting|Overcast]] damage is of the damage type you chose.
 ### Spellcasting Focus Features

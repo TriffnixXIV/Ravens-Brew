@@ -49,7 +49,7 @@ Grafting is very versatile and can lead to many helpful, powerful, ridiculous an
 
 **_Potential Drawbacks_**:
 - Decreased Strength, Dexterity, Constitution or Charisma.
-- A recurring Spell Point cost (for example after every long rest or for each minute of use), as the body requires magical energy to listen to your will or to have sufficient energy to unfold its effects.
+- A recurring [[Spell Points|Spell Point]] cost (for example after every long rest or for each minute of use), as the body requires magical energy to listen to your will or to have sufficient energy to unfold its effects.
 - Heightened vulnerability to Exhaustion, such as being exhausted after a shorter duration of travel, dehydration or starvation, leading to an increased need for rations or breaks.
 - Stigmata.
 

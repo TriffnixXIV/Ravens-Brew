@@ -4,7 +4,7 @@ Additionally, the removal of automatic cantrip scaling has decreased the power o
 
 The following rules consequently merge upcasting into free spellcasting to solve the problems noted above. However, other features are required to make use of these rules, such as the _Cheapskate_ and _Trash Becomes Treasure_ [[Caster Training]] features.
 
-**_Sunken Spells_**: Sunken Spells are spells that have a Spell Point cost below 0.
+**_Sunken Spells_**: Sunken Spells are spells that have a [[Spell Points|Spell Point]] cost below 0.
 
 **_Depth_**: A Sunken Spell has a Depth equal to the number of [[Spell Points]] its cost is below 0 by.
 
@@ -12,4 +12,4 @@ The following rules consequently merge upcasting into free spellcasting to solve
 
 **_Upcasting Sunken Spells_**: When you decide to upcast a Sunken Spell further, the casting cost is increased by the upcasting as usual, adding to the upcast facilitated through Depthcasting.
 ### Example
-Through _Trash Becomes Treasure_, a level 1 Sorcerer has made their Evocation cantrips cost -2 Spell Points, leading to them being Sunken Spells with a Depth of 2. This means that whenever they cast an Evocation cantrip, it is automatically upcast by 2 Spell Points through Depthcasting. For their _Fire Bolt_, this leads to no additional effect by itself, however, they can now upcast their _Fire Bolt_ by 1 additional Spell Point to bring its casting cost to 1 Spell Point, being upcast by a total of 3 Spell Points, increasing its damage from 1d10 to 2d10. Starting with level 5, _Trash Becomes Treasure_ will reduce its cost by 3 instead, leading to this damage increase becoming automatic and free.
+Through _Trash Becomes Treasure_, a level 1 Sorcerer has made their Evocation cantrips cost -2 [[Spell Points]], leading to them being Sunken Spells with a Depth of 2. This means that whenever they cast an Evocation cantrip, it is automatically upcast by 2 [[Spell Points]] through Depthcasting. For their _Fire Bolt_, this leads to no additional effect by itself, however, they can now upcast their _Fire Bolt_ by 1 additional [[Spell Points|Spell Point]] to bring its casting cost to 1 [[Spell Points|Spell Point]], being upcast by a total of 3 [[Spell Points]], increasing its damage from 1d10 to 2d10. Starting with level 5, _Trash Becomes Treasure_ will reduce its cost by 3 instead, leading to this damage increase becoming automatic and free.

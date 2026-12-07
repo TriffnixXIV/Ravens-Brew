@@ -2,7 +2,7 @@ Spellcasting is fundamentally reworked:
 - [[Spell Points]] and [[Spell Limits]] replace spell slots.
 - [[Spell Check|Spell checks]] are introduced to have players roll more.
 - [[Spellcasting Focus|Spellcasting Foci]] now determine which spell schools you can cast more powerfully.
-- [[Upcasting]] is adjusted to fit with Spell Points and to make cantrips upcastable.
+- [[Upcasting]] is adjusted to fit with [[Spell Points]] and to make cantrips upcastable.
 - [[Overcasting]] is introduced to go even further beyond with [[Upcasting]].
 - [[Sunken Spells & Depthcasting]] are introduced for cheapened spells.
 - [[Caster Training]] offers a bunch of feature options for casters to make them more distinct from level 1 onwards.
@@ -10,7 +10,7 @@ Spellcasting is fundamentally reworked:
 #### Overview
 Firstly, casting a spell now uses [[Spell Points]] and [[Spell Limits]] instead of spell slots, secondly, spells now always require the caster to roll a [[Spell Check|Spell check]] that influences Spell attack rolls and replaces the Spell save DC to turn it into a contest, and thirdly, it is now possible to cast multiple spells a round and even [[Upcasting|upcast]] spells further than before through [[Overcasting]], though the spellcaster takes damage and risks [[Conditions#Weavestrain|Weavestrain]] by doing so.
 
-Additionally, Spellcasting has been supplemented with [[Caster Training]] to offer novel ways of interacting with spells and customize the character. The inner workings of [[Spellcasting Focus|Spellcasting Foci]] have been changed as well to make them and spells schools more relevant. Cantrips have been reworked to not scale automatically, instead, they can now be upcast. Also, [[Sunken Spells & Depthcasting]] have been introduced for automatic upcasting on negative Spell Point costs, which are achievable through Caster Training.
+Additionally, Spellcasting has been supplemented with [[Caster Training]] to offer novel ways of interacting with spells and customize the character. The inner workings of [[Spellcasting Focus|Spellcasting Foci]] have been changed as well to make them and spells schools more relevant. Cantrips have been reworked to not scale automatically, instead, they can now be upcast. Also, [[Sunken Spells & Depthcasting]] have been introduced for automatic upcasting on negative [[Spell Points|Spell Point]] costs, which are achievable through Caster Training.
 
 Some [[Spells]] have seen changes to fit with [[AC-less Defence]], and some spells have been changed to interact with [[Conditions#Wounded|Wounds]], as caused by [[Aimed Strikes]]. Similarly, the [[Rite of Regeneration]] has been added as a method of removing [[Conditions#Disabled|Disabilities]]. Some Spells have been changed to upcast better.
 
@@ -39,7 +39,7 @@ Some [[Spells]] have seen changes to fit with [[AC-less Defence]], and some spel
 | 19           |                    | 30           | 114          | 116  | 117  | 118  |
 | 20           |                    | 31           | 120          | 122  | 123  | 124  |
 | x            | (x+7)/4            | 3(x+1)/2     | 6x           | 6x+2 | 6x+3 | 6x+4 |
-The columns to the right of the spell points column show how many Spell Points spellcasters with half levels and third levels have access to, for example when having Ranger or Arcane Trickster levels. Generally, you gain 6 Spell Points per Spellcaster level, 3 Spell Points per Halfcaster level, and 2 Spell Points per Thirdcaster level.
+The columns to the right of the spell points column show how many [[Spell Points]] spellcasters with half levels and third levels have access to, for example when having Ranger or Arcane Trickster levels. Generally, you gain 6 [[Spell Points]] per Spellcaster level, 3 [[Spell Points]] per Halfcaster level, and 2 [[Spell Points]] per Thirdcaster level.
 
 The numbers are calculated through the formulas given in the last row. The results are always rounded down.
 

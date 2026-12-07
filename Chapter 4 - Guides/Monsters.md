@@ -169,7 +169,7 @@ Alternatively, you can use multiple d6 and two regions for each monster to track
 
 **_Tracking Wounds and Disabilities_**: Tracking [[Conditions#Wounded|Wounds]] and [[Conditions#Disabled|Disabilities]] can be done similar to how Conditions are tracked for monsters generally. However, as a monster can have multiple wounds and they relate to specific body parts, you'll have to also track which body parts are affected. Consider adding the name of a wounded body part to the list of conditions affecting the monster, and crossing it through or marking it with an X when it is disabled. This is tedious. Outsource this to a consenting player if possible.
 ### Spellcasting
-**_Spell Points_**: Monsters with spellcasting also use [[Spell Points]] and a [[Spell Limits]] and can [[Overcasting|Overcast]] and [[Upcasting|Upcast]] similar to player characters. The following table shows the suggested Spell Point amounts and Spell Limits depending on the CR of the monster, assuming they focus on spellcasting in combat:
+**_Spell Points_**: Monsters with spellcasting also use [[Spell Points]] and a [[Spell Limits]] and can [[Overcasting|Overcast]] and [[Upcasting|Upcast]] similar to player characters. The following table shows the suggested [[Spell Points|Spell Point]] amounts and [[Spell Limits]] depending on the CR of the monster, assuming they focus on spellcasting in combat:
 
 | Challenge Rating | Spell Points | Spell Limits |
 | ---------------- | ------------ | ------------ |
@@ -183,18 +183,18 @@ Alternatively, you can use multiple d6 and two regions for each monster to track
 | 15               | 54           | 27           |
 | 17               | 60           | 30           |
 | x                | 3(x+3)       | 3(x+3)/2     |
-**_Lessened Spell Point Amount_**: As you may notice, monsters have less Spell Points at their disposal than player characters. This is meant to make it easier for a monster to run out of Spell Points during a singular combat, and it is also meant to limit the amount of powerful spells the monster can cast during that combat. The monster should have access to a spell that does not cost Spell Points, such as a cantrip or a signature spell, to fall back to when the Spell Points run out.
+**_Lessened Spell Point Amount_**: As you may notice, monsters have less [[Spell Points]] at their disposal than player characters. This is meant to make it easier for a monster to run out of [[Spell Points]] during a singular combat, and it is also meant to limit the amount of powerful spells the monster can cast during that combat. The monster should have access to a spell that does not cost [[Spell Points]], such as a cantrip or a signature spell, to fall back to when the [[Spell Points]] run out.
 
-**_Spell Checks_**: Monsters generally use their spell attack modifier for their Spell checks.
+**_Spell Checks_**: Monsters generally use their spell attack modifier for their [[Spell Check|Spell checks]].
 
 **_Monster Signature Spells_**: Monsters with spellcasting may have a spell that is iconic for their flavour of spellcasting. This spell should be on the weaker side of its spells and the monster should be able to cast that spell for free, as if it was a cantrip.
 
-**_Tracking Spell Points_**: Spell Points can be tracked and customized in the same manner as Hit Points.
+**_Tracking Spell Points_**: [[Spell Points]] can be tracked and customized in the same manner as Hit Points.
 
 **_Converting Monsters with Spellcasting_**: To convert a monster that already uses spells to this system, follow these steps:
-- Note a Spell Point amount and Spell Limits that befit the Challenge Rating of the monster, as shown in the table above.
-- Note the Spell check modifier based on the previous spell attack modifier.
-- Pick one signature spell for that monster and note the Spell Point cost of the other spells.
+- Note a [[Spell Points|Spell Point]] amount and [[Spell Limits]] that befit the Challenge Rating of the monster, as shown in the table above.
+- Note the [[Spell Check|Spell check]] modifier based on the previous spell attack modifier.
+- Pick one signature spell for that monster and note the [[Spell Points|Spell Point]] cost of the other spells.
 - You may check the list of [[Caster Training]] features and choose a number of features roughly equal to the Proficiency Bonus of the monster to enhance their spellcasting.
 ### Customizing a Monster
 **_Adding Weakspots_**: Some monsters have weakspots, such as their eyes or an exposed organ, that can lend itself to [[Aimed Strikes]] of the party. These weak points might be associated with a reduced, nullified or negative Damage Reduction, or with Vulnerability to specific damage types. Consider adding such weakspots to monsters with high Damage Reduction to give the party a way to deal more significant damage, and consider adding them to monsters with lots of Hit Points to allow for variety in attacks so that combat does not grow stale.

@@ -112,11 +112,11 @@ Additionally, all classes receive a new feature on level 5 that revolves around 
 
 **_Level 2 - Font of Magic_**: You now have Sorcery Points equal to twice your Sorcerer level instead, starting with 4 Sorcery Points at level 2. The cost of Metamagic Options is doubled accordingly.
 
-**_Level 2 - Converting Spell Points to Sorcery Points_**: You can spend any number of unspent Spell Points to convert them into Sorcery Points, no action required. When doing so, you gain 2 Sorcery Points for every 3 Spell Points spent.
+**_Level 2 - Converting Spell Points to Sorcery Points_**: You can spend any number of unspent [[Spell Points]] to convert them into Sorcery Points, no action required. When doing so, you gain 2 Sorcery Points for every 3 [[Spell Points]] spent.
 
-**_Level 2 - Converting Sorcery Points to Spell Points_**: As a Bonus Action, you can spend any number of unspent Sorcery Points to convert them into Spell Points. When doing so, you gain one Spell Point for every spent Sorcery Point.
+**_Level 2 - Converting Sorcery Points to Spell Points_**: As a Bonus Action, you can spend any number of unspent Sorcery Points to convert them into [[Spell Points]]. When doing so, you gain one [[Spell Points|Spell Point]] for every spent Sorcery Point.
 
-**_Level 2 - Metamagic - Quickened Spell_**: You can now use this feature even if you have already spent Spell Points this round, and you can spend more Spell Points afterwards.
+**_Level 2 - Metamagic - Quickened Spell_**: You can now use this feature even if you have already spent [[Spell Points]] this round, and you can spend more [[Spell Points]] afterwards.
 
 **_Level 3 - Sorcerer Training (new)_**: You receive one additional [[Caster Training]] feature.
 
@@ -124,7 +124,7 @@ Additionally, all classes receive a new feature on level 5 that revolves around 
 
 **_Level 5 - Sorcerous Surge (new)_**: Choose one of the following [[Surge Dice|Surge Die]] features:
 - _Heightened Presence_: While your Innate Sorcery feature is active, your Surge Dice are d8 instead of d6.
-- _Anticipated Flow_: You can spend Surge Dice to add the roll to all of your Overcast saves until the start of your next turn.
+- _Anticipated Flow_: You can spend Surge Dice to add the roll to all of your [[Overcasting|Overcast]] saves until the start of your next turn.
 #### Draconic Sorcery
 **_Level 3 - Draconic Resilience_**: Instead of adding your Charisma modifier to your AC when you are not wearing Armour, your Charisma modifier is added to your [[AC-less Defence#Damage Reduction|Damage Reduction]].
 #### Wild Magic Sorcery
@@ -132,17 +132,17 @@ Additionally, all classes receive a new feature on level 5 that revolves around 
 ### Warlock
 **_Updated Pact Magic Table_**: The Warlock uses the [[Pact Magic Table]].
 
-**_Level 1 - Pact Magic - Spell Slots_**: Similar to all other classes, you now also use [[Spellcasting#Spell Points|Spell Points]]. However, as your patron is the source of your power, you do not have these Spell Points yourself. Instead, you have the potentially enormous supply of your patron at your disposal, only limited by your ability to be your patrons conduit and your patrons willingness or pact-bound duty to provide for you. As such, you are only limited by your [[Spell Limits]] and their Patronage, as shown in the [[Pact Magic Table]].
+**_Level 1 - Pact Magic - Spell Slots_**: Similar to all other classes, you now also use [[Spellcasting#Spell Points|Spell Points]]. However, as your patron is the source of your power, you do not have these [[Spell Points]] yourself. Instead, you have the potentially enormous supply of your patron at your disposal, only limited by your ability to be your patrons conduit and your patrons willingness or pact-bound duty to provide for you. As such, you are only limited by your [[Spell Limits]] and their Patronage, as shown in the [[Pact Magic Table]].
 
-**_Level 1 - Patronage_**: Your Patronage determines how often you can spend your patrons Spell Points before they temporarily cut off your supply. This is the case after you've spent their Spell Points a number of times equal to the number noted in the table above, with the count resetting after you finish a Short or Long Rest.
+**_Level 1 - Patronage_**: Your Patronage determines how often you can spend your patrons [[Spell Points]] before they temporarily cut off your supply. This is the case after you've spent their [[Spell Points]] a number of times equal to the number noted in the table above, with the count resetting after you finish a Short or Long Rest.
 
 This may, for example, express your patrons limited willingness to offer their power to a weaker being, a lack of established trust between you and your patron, or terms of the pact agreed upon as such, with the Patronage resetting when you appeal to your patron or ask for more during a Rest, or, again, because the pact says so.
 
-**_Level 1 - Patronage with other Spell Point Features_**: When one of your features uses Spell Points, you can decide to use your patrons Spell Points instead, at the cost of a Patronage use. For example, you can use your Patronage to spend any number of Spell Points to get Sorcery Points through the Sorcerers conversion feature. This is constrained by the [[Spell Limits]] as usual.
+**_Level 1 - Patronage with other Spell Point Features_**: When one of your features uses [[Spell Points]], you can decide to use your patrons [[Spell Points]] instead, at the cost of a Patronage use. For example, you can use your Patronage to spend any number of [[Spell Points]] to get Sorcery Points through the Sorcerers conversion feature. This is constrained by the [[Spell Limits]] as usual.
 
 **_Level 1 - Free Eldritch Invocations_**: When an Eldritch Invocation Option allows you to cast a spell without expending a spell slot, the following rules apply:
-- You instead cast that spell without spending Spell Points through that Eldritch Invocation.
-- You cast the spell as if you've spent its original Spell Point cost on it.
+- You instead cast that spell without spending [[Spell Points]] through that Eldritch Invocation.
+- You cast the spell as if you've spent its original [[Spell Points|Spell Point]] cost on it.
 
 **_Level 3 - Warlock Training (new)_**: You receive one additional [[Caster Training]] feature.
 
@@ -152,7 +152,7 @@ This may, for example, express your patrons limited willingness to offer their p
 ### Wizard
 **_Updated Spellcasting Table_**: The Wizard uses the [[Fullcaster Table]].
 
-**_Level 1 - Arcane Recovery_**: Once per Long Rest, when you finish a Short Rest, you can recover a number of Spell Points equal to your Wizard Preparation Limit.
+**_Level 1 - Arcane Recovery_**: Once per Long Rest, when you finish a Short Rest, you can recover a number of [[Spell Points]] equal to your Wizard [[Spell Limits#Preparation Limit|Preparation Limit]].
 
 **_Level 1 - Wizard Training (new)_**: You receive one additional [[Caster Training]] feature, and another one at Wizard level 3.
 
@@ -160,10 +160,10 @@ This may, for example, express your patrons limited willingness to offer their p
 - _Weavebond_: When casting a spell that costs at least 9 [[Spell Points]], you can spend one Surge Die to maintain access to a remnant strand of the weave, giving you a number of [[Spell Points#Temporary Spell Points|Temporary Spell Points]] equal to the roll until the end of your next turn.
 - _Attention_: You can spend Surge Dice to add the roll to your Concentration checks.
 #### Abjurer
-**_Level 3 - Arcane Ward_**: Instead of depending on the use of a spell slot, the Arcane Ward now depends on the use of Spell Points. Whenever you cast an Abjuration spell with Spell Points, the ward regains a number of Hit Points equal to the number of Spell Points spent.
+**_Level 3 - Arcane Ward_**: Instead of depending on the use of a spell slot, the Arcane Ward now depends on the use of [[Spell Points]]. Whenever you cast an Abjuration spell with [[Spell Points]], the ward regains a number of Hit Points equal to the number of [[Spell Points]] spent.
 
-Alternatively, as a Bonus Action, you can spend any number of Spell Points, and the ward regains a number Hit Points equal to the number of Spell Points spent.
+Alternatively, as a Bonus Action, you can spend any number of [[Spell Points]], and the ward regains a number Hit Points equal to the number of [[Spell Points]] spent.
 
-When casting an Abjuration spell with reduced Spell Point cost, the ward gains a number of Temporary Hit Points equal to the Spell Point cost reduction.
+When casting an Abjuration spell with reduced [[Spell Points|Spell Point]] cost, the ward gains a number of Temporary Hit Points equal to the [[Spell Points|Spell Point]] cost reduction.
 #### Diviner
-**_Level 6 - Expert Divination_**: Casting Divination spells comes so easily to you that it expends only a fraction of your spellcasting efforts. After spending at least 6 Spell Points to cast a Divination spell, you recover 2 Spell Points for every 3 Spell Points you've spent.
+**_Level 6 - Expert Divination_**: Casting Divination spells comes so easily to you that it expends only a fraction of your spellcasting efforts. After spending at least 6 [[Spell Points]] to cast a Divination spell, you recover 2 [[Spell Points]] for every 3 [[Spell Points]] you've spent.

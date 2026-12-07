@@ -4,7 +4,7 @@ Scene checks are a new way to use ability checks that involve risk and feature v
 
 **_Succeeding on a Scene Check_**: To succeed on a Scene check, you have to succeed on an associated ability check of a given difficulty a given number of times, usually three times. These successes don't have to be in a row.
 
-**_Failing a Scene Check_**: A failure on an associated ability check does not lead to failure directly; instead, such a failure leads to a cost of some kind, be it through damage, Spell Point expenditure, Exhaustion levels, breaking equipment, coins or other such ways.
+**_Failing a Scene Check_**: A failure on an associated ability check does not lead to failure directly; instead, such a failure leads to a cost of some kind, be it through damage, [[Spell Points|Spell Point]] expenditure, Exhaustion levels, breaking equipment, coins or other such ways.
 
 The Scene check fails when the participants decide they cannot afford the cost anymore or are unable to take the cost.
 

@@ -1,4 +1,6 @@
 ### v0.9.6
+### General
+- added a multitude of links.
 #### [[Martial Training]]
 - removed _Intuitive Parry_ due to overlap with the Monk.
 - changed _Guardian_ to use your reach instead of a fixed 5 foot distance.

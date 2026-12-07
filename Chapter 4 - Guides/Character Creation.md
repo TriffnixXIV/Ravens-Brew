@@ -12,9 +12,9 @@ Choose your class as usual, but adapt the following details:
 
 **_Class Feature Changes_**: Some [[Classes|classes]] received changes to their features to bring those in line with this homebrew, and some received new features. Check the section on your class to make sure you adapt those features accordingly.
 
-**_Spellcasting Changes_**: [[Spellcasting]] has been fundamentally changed, so you no longer track spell slots, but how many [[Spell Points]] you have at your disposal and your [[Spell Limits]]. At level 1, you have 6 Spell Points and Spell Limits of 3.
+**_Spellcasting Changes_**: [[Spellcasting]] has been fundamentally changed, so you no longer track spell slots, but how many [[Spell Points]] you have at your disposal and your [[Spell Limits]]. At level 1, you have 6 [[Spell Points]] and [[Spell Limits]] of 3.
 
-**_Spell Changes_**: When choosing spells, note their spell school and their Spell Point cost. The Spell Point cost is equal to three times a spells level. The spell school is important to determine to which [[Spell Check|Spell checks]] you roll without Disadvantage, depending on the [[Spellcasting Focus]] you use. Consider which spell schools you want to emphasize and choose your Spellcasting Focus accordingly.
+**_Spell Changes_**: When choosing spells, note their spell school and their [[Spell Points|Spell Point]] cost. The [[Spell Points|Spell Point]] cost is equal to three times a spells level. The spell school is important to determine to which [[Spell Check|Spell checks]] you roll without Disadvantage, depending on the [[Spellcasting Focus]] you use. Consider which spell schools you want to emphasize and choose your [[Spellcasting Focus]] accordingly.
 
 **_Caster Training_**: If you play a spellcaster, you might receive additional [[Caster Training]]. Check the section on your [[Classes|class]] to find out how many features you receive.
 
@@ -34,7 +34,7 @@ Choose your Equipment as usual, but adapt the following details:
 
 **_Blocking_**: Note your [[Blocking]] Bonus for the Shield you use.
 
-**_Spellcasting Focus_**: Your [[Spellcasting Focus]] determines to which Spell checks you roll without Disadvantage, as noted above and described there.
+**_Spellcasting Focus_**: Your [[Spellcasting Focus]] determines to which [[Spell Check|Spell checks]] you roll without Disadvantage, as noted above and described there.
 ### Other Steps
 **_Unchanged_**: Determine your ability scores, choose your alignment, and fill in the details as usual.
 

@@ -16,4 +16,4 @@ You can use Surge Dice for the following effects:
 
 **_Speed_**: You gain 10 feet of movement that you can immediately use.
 
-**_Tenacity_**: You gain temporary hit points equal to the roll until the start of your next turn.
+**_Tenacity_**: You gain Temporary Hit Points equal to the roll until the start of your next turn.
