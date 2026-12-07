@@ -8,18 +8,18 @@ _Transmutation (Bard, Sorcerer, Warlock, Wizard)_
 - Components: V, S.
 - Duration: Instantaneous.
 
-You amplify a spell with your own magical prowess. If the result of your [[Spell Check|Spell check]] exceeds 10 + the spells cost, the spell is upcast by a number of [[Spell Points]] equal to your Spellcasting ability modifier (at least 1) at no additional cost.
+You amplify a spell with your own magical prowess. Make a [[Spell Check|Spell check]]. If the result exceeds 10 + the spells cost, the spell is [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Spellcasting ability modifier (at least 1) at no additional cost.
 
-_Upcasting_: Every additional [[Spell Points|Spell Point]] spent on this spell is used to upcast the target spell regardless of whether you succeed on the check above.
+_Upcasting_: Every additional [[Spell Points|Spell Point]] spent on this spell is used to [[Upcasting|upcast]] the target spell regardless of whether you succeed on the check above.
 #### Assist
 _Enchantment (Bard, Cleric, Druid)_
 - Cost: 0 [[Spell Points]].
-- Casting Time: Reaction, which you take when you see a spell being cast.
+- Casting Time: Reaction, which you take when you see someone make a [[Spell Check|Spell check]].
 - Range: 30 feet.
 - Components: V, S.
 - Duration: Instantaneous.
 
-You lend the caster your spellcasting ability for their spell. If the result of your [[Spell Check|Spell check]] exceeds the current result of the triggering spell, it replaces it.
+You lend the caster your spellcasting ability for their spell. Make a [[Spell Check|Spell check]]. If the result exceeds the current result of the triggering spell, it replaces it.
 #### Aura of Amplification
 _Transmutation (Bard, Sorcerer)_
 - Cost: 9 [[Spell Points]].
@@ -49,7 +49,7 @@ When the chain deals damage to a body part, it triggers a [[Aimed Strikes|Wound 
 
 The chain has a Hit DC of 14, a Damage Reduction of 10 and 10 Hit Points. When the Hit Points reach 0, the spell ends.
 
-A creature can pull on the chain to try to pull one of the chained targets, making a Strength (Athletics) check contested by the targets Strength (Athletics) check. Loose objects are treated as if they rolled a 5, fastened objects are treated as if they rolled a 25. If the contesting checks both exceed this spells [[Spell Check|Spell check]], the chain breaks free from the targets, dealing 3d4 Piercing damage to each again and ending the spell. Otherwise, when the puller wins the contest, the target is pulled 5 feet towards them and knocked Prone. If the target is more than one size larger than the puller, they are unaffected.
+A creature can pull on the chain to try to pull one of the chained targets, making a Strength (Athletics) check contested by the targets Strength (Athletics) check. Loose objects are treated as if they rolled a 5, fastened objects are treated as if they rolled a 25. Make a [[Spell Check|Spell check]]. If the contesting checks both exceed this check, the chain breaks free from the targets, dealing 3d4 Piercing damage to each again and ending the spell. Otherwise, when the puller wins the contest, the target is pulled 5 feet towards them and knocked Prone. If the target is more than one size larger than the puller, they are unaffected.
 
 _Upcasting_: For every additional [[Spell Points|Spell Point]] spent, the Hit Points of the chain increase by 2. For every 2 additional spell points spent, both damage instances are increased by 1d4.
 #### Gift

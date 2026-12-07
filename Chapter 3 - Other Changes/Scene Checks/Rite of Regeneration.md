@@ -8,7 +8,7 @@ When a creature has a [[Conditions#Disabled|disabled]] or malfunctioning body pa
 
 After three Regeneration checks succeeded, the treated body part is no longer disabled. Instead, it is wounded until the target takes a long rest. Afterwards, the body part is healthy again.
 
-**_Rolling a Regeneration check_**: To roll a Regeneration check, the conductor casts Cure Wounds on the target, upcasting if they choose to. The [[Spell Check|Spell check|]] of this casting is the initial value of the Regeneration check. Any healing transmitted through this casting is also added to the result. If the result is at least 30, the check succeeds.
+**_Rolling a Regeneration check_**: To roll a Regeneration check, the conductor casts Cure Wounds on the target, [[Upcasting|upcasting]] if they choose to, and roll a [[Spell Check|Spell check]] for this spell. The result is the initial value of the Regeneration check. Any healing transmitted through this casting is also added to the result. If the result is at least 30, the check succeeds.
 
 _Rolling a 20_: When a 20 is rolled on the d20 of the [[Spell Check|Spell check]], the Rite of Regeneration succeeds without the need for further Regeneration checks.
 
