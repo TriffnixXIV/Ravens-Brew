@@ -1,16 +1,17 @@
-### towards v1
+### Planned
 - http://dnd2024.wikidot.com/artificer:main.
+- add illustrations (find artist).
 - improve introductory texts and text flow throughout the book.
 	- reflavour Part 1 to center more around defence?
 	- move Aimed Strikes and Contests to Part 3?
-- add illustrations (find artist).
+- add more [[Overcasting]] examples: Reactions & multi-Overcasting.
+- add [[Armour#Armour Pieces|Armour piece]] pricing examples.
 - make wound saves fail more quickly and scale more intuitively.
 - change wounds to not heal on every instance of healing.
 - [[Spell Check]]: decide: roll or make a check? Align accordingly.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
-- add more [[Overcasting]] examples: Reactions & multi-Overcasting.
+### Undecided
 - make [[Spellcasting Focus]] use Training like all other Equipment?
-- add [[Armour#Armour Pieces|Armour piece]] pricing examples.
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?
 - change _Amplify_ to give a flat damage/healing buff?
