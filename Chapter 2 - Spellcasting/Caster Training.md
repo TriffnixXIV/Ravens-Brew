@@ -27,7 +27,7 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 
 **_Insistence_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you add a bonus of 1 to the checks total for every 3 [[Spell Points]] you've spent on the corresponding spellcast.
 
-**_Jack Up_**: When you cast a spell, roll a [[Spell Check|Spell check]] if you don't automatically roll one by doing so. The spell is automatically upcast by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
+**_Jack Up_**: When you cast a spell, roll a [[Spell Check|Spell check]] if you don't automatically roll one by doing so. The spell is automatically [[Upcasting|upcast]] by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
 
 **_Keen Gestures_**: Choose a number of spells equal to your Caster Proficiency Bonus that require somatic components. When you roll a [[Spell Check|Spell check]] for one of those spells and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you gain a bonus to your [[Spell Check|Spell check]] equal to your Dexterity modifier (at least 1). Whenever your Caster Proficiency Bonus increases later, you can choose an additional spell to add to this feature.
 
@@ -105,13 +105,13 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 **_Cheapskate_**: Choose one of your spells. When your Spellcaster level exceeds its [[Spell Points|Spell Point]] cost, its cost is reduced by your Caster Proficiency Bonus. The following rules also apply:
 - _Restraint_: Your [[Spell Points|Spell Point]] maximum decreases by your Spellcaster level.
 - _Depthcasting_: If the casting cost is reduced to below 0 this way, the rules for [[Sunken Spells & Depthcasting]] apply.
-- _Impermanence_: If you reduce the cost of a spell that restores Hit Points to 1 [[Spell Points|Spell Point]] or less, it only gives Temporary Hit Points when cast at reduced cost. Similarly, if you reduce the cost of a spell that permanently creates something to 1 [[Spell Points|Spell Point]] or less, the creation becomes temporary, too. In both cases, the effects vanish as soon as you cast the spell for 1 [[Spell Points|Spell Point]] or less again. If those spells are upcast to cost at least 2 [[Spell Points]], their effects return to normal.
-- _Example_: If you apply this feature to _Cure Wounds_ with a Caster Proficiency Bonus of +3, you can cast it for free to give the target 2d8+mod Temporary Hit Points, or upcast it by 3 [[Spell Points]], spending 3 [[Spell Points]] in total to restore the 4d8+mod Hit Points that would usually cost 6 [[Spell Points]].
+- _Impermanence_: If you reduce the cost of a spell that restores Hit Points to 1 [[Spell Points|Spell Point]] or less, it only gives Temporary Hit Points when cast at reduced cost. Similarly, if you reduce the cost of a spell that permanently creates something to 1 [[Spell Points|Spell Point]] or less, the creation becomes temporary, too. In both cases, the effects vanish as soon as you cast the spell for 1 [[Spell Points|Spell Point]] or less again. If those spells are [[Upcasting|upcast]] to cost at least 2 [[Spell Points]], their effects return to normal.
+- _Example_: If you apply this feature to _Cure Wounds_ with a Caster Proficiency Bonus of +3, you can cast it for free to give the target 2d8+mod Temporary Hit Points, or [[Upcasting|upcast]] it by 3 [[Spell Points]], spending 3 [[Spell Points]] in total to restore the 4d8+mod Hit Points that would usually cost 6 [[Spell Points]].
 _Repeatable_: You can pick this feature multiple times, but only for different spells.
 
 **_Cheat_**: When you spend [[Spell Points]], you can increase your [[Spell Limits#Casting Limit|Casting Limit]] by twice your Caster Proficiency Bonus until the start of your next turn. You can use this feature a number of times equal to your Caster Proficiency Bonus per Long Rest.
 
-**_Flow_**: If you've spent a number of [[Spell Points]] equal to at least your [[Spell Limits#Casting Limit|Casting Limit]] since the start of your last turn and cast a spell, that spell is upcast by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
+**_Flow_**: If you've spent a number of [[Spell Points]] equal to at least your [[Spell Limits#Casting Limit|Casting Limit]] since the start of your last turn and cast a spell, that spell is [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
 
 **_Hoarder_**: Your [[Spell Points|Spell Point]] maximum increases by twice your Caster Proficiency Bonus.
 

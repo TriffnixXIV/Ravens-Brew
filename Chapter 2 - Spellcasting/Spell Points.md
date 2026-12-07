@@ -17,7 +17,7 @@ Spell slots are replaced by Spell Points and [[Spell Limits]]. These rules run r
 | 8            | 24               |
 | 9            | 27               |
 | x            | 3x               |
-The Spell Point cost, as you might notice, is equal to three times its level. This is only the initial cost, as the final cost can be increased through upcasting and reduced through a few features. When these rules speak of a spells Spell Point cost, they refer to the initial cost, and they speak of casting costs when the final cost is intended.
+The Spell Point cost, as you might notice, is equal to three times its level. This is only the initial cost, as the final cost can be increased through [[Upcasting]] and reduced through a few features. When these rules speak of a spells Spell Point cost, they refer to the initial cost, and they speak of casting costs when the final cost is intended.
 
 **_Other Features Using Spell Slots_**: Some features that are not spells make use of spell slots regardless. These features now also use Spell Points instead, with the Spell Point amounts that they can use being multiples of three, similar to the conversion of spell slots to Spell Points otherwise. Some class features have been explicitly adjusted, as described in the chapter on [[Classes|classes]].
 ### Temporary Spell Points

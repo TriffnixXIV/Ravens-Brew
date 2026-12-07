@@ -17,7 +17,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - clarified how to determine [[Spell Limits#Casting Limit|Casting Limit]] and [[Spell Limits#Preparation Limit|Preparation Limit]].
 #### [[Spells]]
 - added [[Spells#Inhibit|Inhibit]] and [[Spells#Zone of Inhibition|Zone of Inhibition]] to temporarily reduce [[Spell Limits#Casting Limit|Casting Limit]]s.
-- added [[Spells#Aura of Amplification|Aura of Amplification]] to temporarily increase [[Spell Limits#Casting Limit|Casting Limits]] and allow free upcasting.
+- added [[Spells#Aura of Amplification|Aura of Amplification]] to temporarily increase [[Spell Limits#Casting Limit|Casting Limits]] and allow free [[Upcasting]].
 - changed [[Spells#Counterspell|Counterspell]] and [[Spells#Dispel Magic|Dispel Magic]] slightly to benefit more from being cheapened.
 - made some wordings more consistent.
 #### [[Sunken Spells & Depthcasting]]
@@ -168,7 +168,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - turned [[Spellcasting#Upcasting|Upcasting]] into its own subsection.
 - clarified that [[Upcasting]] works through increasing the spells cost, and not through spending additional [[Spell Points]] separately.
 - removed automatic cantrip scaling.
-- cantrips can now be upcast.
+- cantrips can now be [[Upcasting|upcast]].
 - added a paragraph about preparing spells when multiclassing that is in line with base rules, but translated to use the [[Spell Limits#Casting Limit|Casting Limit]].
 - added a subsection on [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthcasting]], describing what happens when a spells cost is below 0.
 #### [[Spellcasting Focus]]
@@ -185,7 +185,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - added _By Any Means_, allowing rerolls of the [[Overcasting|Overcast]] save in exchange for more [[Overcasting|Overcast]] Damage.
 - renamed _Spell Specialization_ to _Cheapskate_ and allows the choice of two spells instead of one.
 - _Hoarder_ can now be picked multiple times.
-- reworked _Cantrip Upcasting_ into _Trash Becomes Treasure_, giving a limited amount of free upcasting to free spells.
+- reworked _Cantrip Upcasting_ into _Trash Becomes Treasure_, giving a limited amount of free [[Upcasting]] to free spells.
 - reworded _Amplify_ a little.
 - _Beyond The Medium_ now turns the chosen body part into a [[Spellcasting Focus]] instead of making it usable as if it was one, making it clear that it can be used for _Double Up_.
 - renamed _Dual Spellcasting Focus_ to _Double Up_.
@@ -203,7 +203,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 #### [[Spellcasting]]
 - Explicated that it is now possible to cast multiple spells with [[Spell Points|Spell Point]] costs in a turn.
 #### [[Caster Training]]
-- added _Cantrip Upcasting_ to upcast Cantrips.
+- added _Cantrip Upcasting_ to [[Upcasting|upcast]] Cantrips.
 - added _Hoarder_ to gain more [[Spell Points]].
 - changed _Expectation_ to give Advantage on the [[Overcasting|Overcast]] save instead.
 - added _Insistence_ feature, doubling the effect of _Emphasis_.

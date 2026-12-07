@@ -30,11 +30,11 @@ _Transmutation (Bard, Sorcerer)_
 
 An aura radiates from you in a 30-foot Emanation for the duration. While in the aura, spellcasters have their [[Spell Limits#Casting Limit|Casting Limit]] increased by a number of [[Spell Points]] equal to your Charisma modifier (at least 1).
 
-When you see a spell being cast in this aura, you can decide at will to have that spell be upcast by a number of [[Spell Points]] equal to your Charisma modifier (at least 1) at no additional cost.
+When you see a spell being cast in this aura, you can decide at will to have that spell be [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Charisma modifier (at least 1) at no additional cost.
 
 When the spell ends, you receive 1 [[Conditions#Weavestrain|Weavestrain]] level.
 
-_Upcasting_: For every additional 3 [[Spell Points]] spent, the [[Spell Limits#Casting Limit|Casting Limit]] increase and free upcast amount increases by 1.
+_Upcasting_: For every additional 3 [[Spell Points]] spent, the [[Spell Limits#Casting Limit|Casting Limit]] increase and free [[Upcasting|upcast]] amount increases by 1.
 #### Chain
 _Conjuration (Warlock, Wizard)_
 - Cost: 6 [[Spell Points]].
@@ -292,12 +292,12 @@ Choose one creature, object, or magical effect within range. Make a [[Spell Chec
 
 _Upcasting_: For every additional [[Spell Points|Spell Point]] spent, your [[Spell Check|Spell check]] bonus increases by 1.
 ### Spells with adjusted Upcasting
-The following only states the changes to the spells upcasting. The rest of the spell remains unchanged.
+The following only states the changes to the spells [[Upcasting]]. The rest of the spell remains unchanged.
 
 Roughly, the changes are as follows:
 - If a non-cantrip spell targets a single creature and only deals damage once, it now uses one additional damage die for every additional 2 [[Spell Points]] spent if it needed 3 before.
-- If a spells upcasting bonus for 3 [[Spell Points]] can be roughly divided to be scaled by one or two [[Spell Points|Spell Point]] increments instead, it now is.
-- If a scalable spell couldn't be upcast before, it now can be.
+- If a spells [[Upcasting]] bonus for 3 [[Spell Points]] can be roughly divided to be scaled by one or two [[Spell Points|Spell Point]] increments instead, it now is.
+- If a scalable spell couldn't be [[Upcasting|upcast]] before, it now can be.
 #### Aid
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, each target gains another 2 Hit Points.
 #### Animal Messenger

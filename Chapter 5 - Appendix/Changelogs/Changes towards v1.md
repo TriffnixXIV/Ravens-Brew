@@ -51,7 +51,7 @@
 - changed _Snowball_ to increase damage instead.
 - changed _Twofold Touch_ to use the same damage type as an Unarmed Strike.
 - changed _Cheat_ to be usable as often as some other features.
-- changed _Flow_ to also trigger on overcasting and have a more affordable effect.
+- changed _Flow_ to also trigger when [[Overcasting]] and have a more affordable effect.
 - changed _Flow_ and _Recast_ to use the start of your last turn as a reference point instead of the last round. 
 - added _Transmuted Retaliation_ to change Overcast damage type. Made _Defiance_ damage type agnostic accordingly.
 - added _Class Solidarity_ to give access to another family of Spellcasting Foci and make it usable for spells of multiple classes.
