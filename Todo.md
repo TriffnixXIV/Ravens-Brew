@@ -10,7 +10,6 @@
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add links to the new spell mechanics to spells that use them. Be more generous with links generally.
 - add [[Armour#Armour Pieces|Armour piece]] pricing examples.
-- add Sussur weapons to inflict Weavestrain and silence.
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?
 - balance watchlist: _Limitbreaker_, _Money Shot_, _Cheapskate_, _Jack Up_, _Keen Gestures_.

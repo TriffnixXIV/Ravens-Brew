@@ -46,13 +46,20 @@ _Uncommon Melee Weapon or Piece of Ammunition_
 
 Attacks made with this Weapon or piece of ammunition can't be perceived through sound.
 #### Silvered ...
-_Common Weapon_
+_Common Melee Weapon or Piece of Ammunition_
 
-An alchemical process has bonded silver to this magic weapon. Whenever it hits a creature that is shape-shifted, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
+An alchemical process has bonded silver to this weapon or piece of ammunition. Whenever it hits a creature that is shape-shifted, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
+#### Sussur ...
+_Rare Melee Weapon or Piece of Ammunition_
+
+Reforged in the blue flames of burning sussur wood, this weapon or piece of ammunition is imbued with antimagical properties. It gains the following benefits:
+- Whenever it deals damage to a target that has [[Spell Points]], the target loses one [[Spell Points|Spell Point]] for every 10 damage it took.
+- Whenever it inflicts a [[Conditions#Wounded|Wound]] or [[Conditions#Disabled|Disability]] through an [[Aimed Strikes|Aimed Strike]], the target can't cast spells, can't take the Magic action and can't spend [[Spell Points]] until the end of its next turn.
+- Once per Long Rest, as a Bonus Action, its antimagical properties can be strengthened to make the next hit inflict 3 [[Conditions#Weavestrain|Weavestrain]] levels.
 #### Wounding ...
-_Rare Melee Weapon or Piece of Ammunitition_
+_Rare Melee Weapon or Piece of Ammunition_
 
-When this Weapon or piece of ammunition is used as part of an Aimed Strike and deals damage, the Wound save DC equals the whole damage or 15, whichever is higher, instead.
+When this Weapon or piece of ammunition is used as part of an [[Aimed Strikes|Aimed Strike]] and deals damage, the Wound save DC equals the whole damage or 15, whichever is higher, instead.
 ### Shields
 Given the changes to [[Shields]] in this ruleset, they are in dire need of new magical variants. For example, the classic +X Shields no longer work as usual. Consider replacing +X Shields with their new variant described below.
 #### Shield, +2, +4 or +6

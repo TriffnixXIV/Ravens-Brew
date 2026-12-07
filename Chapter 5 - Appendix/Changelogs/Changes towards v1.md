@@ -21,7 +21,7 @@
 #### [[Conditions]]
 - changed [[Conditions#Weavestrain|Weavestrain]] to be phrased more like Exhaustion. Also made a single level be more potent. Changed _Aura of Amplification_ accordingly.
 #### [[Magic Items]]
-- added changes to _Silvered Weapons_ and _Adamantine Weapons_.
+- added _Adamantine ..._, _Silvered ..._ and _Sussur ..._ as new weapon prefixes.
 ### v0.9.5
 #### General
 - reworded and added a few introductions.
