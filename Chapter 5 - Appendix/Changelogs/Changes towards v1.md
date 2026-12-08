@@ -1,8 +1,12 @@
 ### v0.9.6
 ### General
 - added a multitude of links.
+#### [[Blocking]] & [[Shields]]
+- changed the Block Reaction to not reduce damage to 0 automatically anymore. Instead, Shields now all have an inbuilt Blocking Power, similar to a weapon's Parrying Power.
+- removed the _Free Hand_ property due to an authorial misunderstanding that led to its mistaken introduction.
 #### [[Martial Training]]
 - removed _Intuitive Parry_ due to overlap with the Monk.
+- removed _Free Hand Enhancement_ following the removal of the _Free Hand_ shield property.
 - changed _Guardian_ to use your reach instead of a fixed 5 foot distance.
 #### [[Spell Points]]
 - added _Temporary Spell Points_, in parallel to Temporary Hit Points.

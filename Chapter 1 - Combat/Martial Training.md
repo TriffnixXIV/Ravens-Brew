@@ -148,8 +148,6 @@ If you remain inside an area of effect that required another saving throw, make 
 
 **_Blocking Expert_**: Requires Proficiency in [[Blocking]]. You gain Expertise in [[Blocking]].
 
-**_Free Hand Enhancement_**: You ignore the Disadvantage imposed on D20 Tests by the Free Hand [[Shields#Shield Properties|Shield property]].
-
 **_Interpose Shield_**: Requires Training with [[Shields]] and you to wield a [[Shields|Shield]]. If you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can take a Reaction to take no damage if you succeed on the saving throw.
 
 **_Protection_**: Requires Proficiency in [[Blocking]]. When a creature you can see attacks another creature within 5 feet of you, you can take a Reaction to [[Blocking|block]] that attack, potentially reducing the damage the target creature takes and giving them the cover your [[Shields|Shield]] provides instead of yourself.

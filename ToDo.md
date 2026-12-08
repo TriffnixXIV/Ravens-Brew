@@ -20,6 +20,5 @@
 - balance watchlist: _Limitbreaker_, _Cheapskate_, _Keen Gestures_.
 	- limit _Cheapskate_ to damaging spells?
 	- remove _Keen Gestures_?
-- revert cheaper single-target upcasting?
-	- make AoE upcasting more expensive?
+- make AoE upcasting more expensive?
 - do something about saving throw scaling issues?
