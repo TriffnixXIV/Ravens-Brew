@@ -25,25 +25,15 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 - _Risk_: When you roll a 1 on the d20 of the [[Spell Check|Spell check]] or its total is 0 or below, the spell ends without effect. If it was the only [[Spell Check|Spell check]] for this spell, the Action, Bonus Action, or Reaction you've used to cast it is wasted, and if it was also cast with [[Spell Points]], the spent [[Spell Points]] are restored.
 - _Reward_: When you roll a 20 on the d20 of the [[Spell Check|Spell check]] to determine a saving throw DC, it scores a Critical Hit regardless. Roll the damage dice twice and add them together to determine the damage.
 
-**_Insistence_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you add a bonus of 1 to the checks total for every 3 [[Spell Points]] you've spent on the corresponding spellcast.
-
-**_Jack Up_**: When you cast a spell, roll a [[Spell Check|Spell check]] if you don't automatically roll one by doing so. The spell is automatically [[Upcasting|upcast]] by one [[Spell Points|Spell Point]] for every 5 your [[Spell Check|Spell check]] exceeds 10 by for free.
-
-**_Keen Gestures_**: Choose a number of spells equal to your Caster Proficiency Bonus that require somatic components. When you roll a [[Spell Check|Spell check]] for one of those spells and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you gain a bonus to your [[Spell Check|Spell check]] equal to your Dexterity modifier (at least 1). Whenever your Caster Proficiency Bonus increases later, you can choose an additional spell to add to this feature.
+**_Insistence_**: When you roll a [[Spell Check|Spell check]], you can choose to reroll the check as often as you wish, gaining 1 [[Conditions#Weavestrain|Weavestrain]] level each time you do so. You can use this feature without gaining [[Conditions#Weavestrain|Weavestrain]] a number of times equal to your Caster Proficiency Bonus per Long Rest.
 
 **_Letting Go_**: You gain the following benefits:
 - You roll [[Spell Check|Spell checks]] for spells that consume a material component with a specified cost with Advantage.
-- After rolling a [[Spell Check|Spell check]] for a spell that requires but doesn't consume a material component with a specified cost, you can make the spell consume the material component to reroll the [[Spell Check|Spell check]] with Advantage.
+- After rolling a [[Spell Check|Spell check]] for a spell that requires but doesn't consume a material component with a specified cost, you can make the spell consume the material component to reroll the [[Spell Check|Spell check]] with Advantage. From then on, you roll all remaining [[Spell Check|Spell checks]] for that spell with Advantage.
 
-**_Money Shot_**: Requires _Emphasis_. When you roll a [[Spell Check|Spell check]], you can gain 1 Exhaustion level or 1 [[Conditions#Weavestrain|Weavestrain]] level to turn the roll on the d20 into a 20. This can make the [[Spell Check|Spell check]] score a Critical Hit. Once per Long Rest, you can use this feature without gaining Exhaustion or [[Conditions#Weavestrain|Weavestrain]].
+**_Reliable Casting_**: When you are about to make a [[Spell Check|Spell check]], you can forgo rolling the d20 and treat the roll as an 8, adding your usual modifiers afterwards.
 
-If you are immune to Exhaustion, you must gain [[Conditions#Weavestrain|Weavestrain]] instead.
-
-**_Reliable Casting_**: Incompatible with _Volatile Casting_. Choose a spell school. When you make a [[Spell Check|Spell check]] to cast a spell of that school, you can treat a roll of 7 or lower on the d20 as an 8.
-
-_Repeatable_: You can pick this feature multiple times, but only for different spell schools.
-
-**_Volatile Casting_**: Requires _Gambler_. Incompatible with _Reliable Casting_. When you _gamble_, your [[Spell Check|Spell check]] scores a Critical Hit on a roll of 18-20 on its d20, and the spell ends on a roll of 1-3 on its d20.
+**_Volatile Casting_**: Requires _Gambler_. When you _gamble_, your [[Spell Check|Spell check]] scores a Critical Hit on a roll of 18-20 on its d20, and the spell ends on a roll of 1-3 on its d20.
 ### Spell Features
 **_Arsenal of Tricks_**: Choose a number of spells equal to your Caster Proficiency Bonus with a [[Spell Points|Spell Point]] cost of 0. You always have those spells prepared, and they count as spells of a class of your choice. Whenever your Caster Proficiency Bonus increases later, you can choose an additional spell to add to this feature.
 
@@ -118,6 +108,8 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 _Repeatable_: You can pick this feature multiple times.
 
 **_Hubris_**: Requires a spellbook. You may copy spells from spell scrolls or other spellbooks into your spellbook and prepare them even if their cost exceeds your [[Spell Limits#Preparation Limit|Preparation Limit]].
+
+**_Keen Gestures_**: When you cast a spell that requires somatic components and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you can use an Action or Bonus Action to [[Upcasting|upcast]] that spell by a number of Spell Points equal to your Dexterity modifier (at least 1) at no additional Spell Point cost.
 
 **_Recast_**: When you cast a spell that you've already cast since the start of your last turn, the casting cost is halved.
 

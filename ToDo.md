@@ -18,10 +18,9 @@
 - turn Overcast Saves into Spell checks?
 	- circumvents automatic save success through _Mage Slayer_.
 - add more drawbacks to Overcasting without a chance of failure?
-- balance watchlist: _Limitbreaker_, _Money Shot_, _Cheapskate_, _Insistance_, _Jack Up_, _Keen Gestures_, _Reliable Casting_.
+- balance watchlist: _Limitbreaker_, _Cheapskate_, _Keen Gestures_.
 	- limit _Cheapskate_ to damaging spells?
-	- remove _Money Shot_, _Keen Gestures_, _Jack Up_, _Insistence_?
-	- change _Reliable Casting_ to be a choice to forgo the roll and take 8.
+	- remove _Keen Gestures_?
 - revert cheaper single-target upcasting?
 	- make AoE upcasting more expensive?
 - do something about saving throw scaling issues?

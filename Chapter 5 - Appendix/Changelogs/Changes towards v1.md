@@ -14,8 +14,12 @@
 - Changed _[[Spells#Counterspell|Counterspell]]_ and _[[Spells#Dispel Magic|Dispel Magic]]_ to be more dicey.
 #### [[Caster Training]]
 - updated _Gambler_ and _Volatile Casting_ wording to fit with Spell checks better.
-- changed _Keen Gestures_ to only apply to a selection of spells.
-- changed _Money Shot_ to one free use per Long Rest. Otherwise, using it gives 1 Exhaustion level or 3 Weavestrain stacks now. Made it require _Emphasis_ and moved it to the Spell check feature section.
+- changed _Keen Gestures_ to use action economy to upcast instead of giving a bonus to Spell checks.
+- changed _Insistence_ to run parallel to _By Any Means_, using Weavestrain as cost.
+- removed _Jack Up_, because it is too potent and mechanically flat.
+- changed _Letting Go_ to give more Advantage.
+- changed _Reliable Casting_ to work universally again. It now offers to forgo the roll to take a roll of 8. Removed the incompatibility with _Volatile Casting_.
+- removed _Money Shot_, because being able to regularly force Critical Hits is too strong.
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
 - changed _Defiance_ and _Limitbreaker_ to be incompatible.
 - changed _Hyperfocus_ to cost action economy and movement.
