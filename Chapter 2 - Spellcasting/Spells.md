@@ -241,7 +241,9 @@ _Abjuration (Sorcerer, Wizard)_
 - Components: V, S.
 - Duration: Instantaneous.
 
-An imperceptible barrier of magical force protects you. You take no damage from the triggering attack or Magic Missile spell.
+An imperceptible barrier of magical force protects you. You reduce the damage from the triggering attack or Magic Missile spell by your Spellcasting ability score (at least 12).
+
+_Upcasting_: For every additional 3 [[Spell Points]] spent, the damage reduction increases by 5.
 #### Shield of Faith
 _Abjuration (Cleric, Paladin)_
 - Cost: 3 [[Spell Points]].

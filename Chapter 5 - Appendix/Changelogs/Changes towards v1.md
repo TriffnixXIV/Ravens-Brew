@@ -10,10 +10,6 @@
 - rewritten the entire section.
 - changed Spell checks to only be rolled on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
 - removed a passage about free out-of-combat casting from the _[[Classes#Warlock|Warlock]]_ accordingly.
-#### [[Spells]]
-- Changed _[[Spells#Amplify|Amplify]]_ to give a bonus to damage or healing instead of upcasting.
-- Changed _[[Spells#Counterspell|Counterspell]]_ and _[[Spells#Dispel Magic|Dispel Magic]]_ to be more dicey.
-- Changed [[Spells#Spells with adjusted Upcasting|upcasting adjustments]] to cheapen single-target one-instance damage spell upcasting less.
 #### [[Caster Training]]
 - updated _Gambler_ and _Volatile Casting_ wording to fit with Spell checks better.
 - changed _Keen Gestures_ to use action economy to upcast instead of giving a bonus to Spell checks.
@@ -25,6 +21,11 @@
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
 - changed _Defiance_ and _Limitbreaker_ to be incompatible.
 - changed _Hyperfocus_ to cost action economy and movement.
+#### [[Spells]]
+- changed _[[Spells#Amplify|Amplify]]_ to give a bonus to damage or healing instead of upcasting.
+- changed _[[Spells#Counterspell|Counterspell]]_ and _[[Spells#Dispel Magic|Dispel Magic]]_ to be more dicey.
+- changed _[[Spells#Shield|Shield]]_ to only reduce damage by your Spellcasting ability score and be upcastable.
+- changed [[Spells#Spells with adjusted Upcasting|upcasting adjustments]] to cheapen single-target one-instance damage spell upcasting less.
 #### [[Classes]]
 - changed the Wizard's new _Weavebond_ feature to give _Temporary Spell Points_ instead of making the casting cheaper.
 #### [[Conditions]]
