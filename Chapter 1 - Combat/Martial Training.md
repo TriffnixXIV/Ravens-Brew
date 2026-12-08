@@ -177,11 +177,11 @@ If you remain inside an area of effect that required another saving throw, make 
 
 **_Weapon Locking_**: Requires Proficiency in [[Parrying]]. When you [[Parrying|parry]] a melee Weapon attack and reduce the damage to 0, your [[Parrying|parry]] Weapon locks with the attackers Weapon until either of you leave the others reach or the attacker pulls away the Weapon. Before that, neither of you can make melee attacks with the locked Weapon. When the attacker pulls away their Weapon without leaving your reach, you can take a Free Reaction or Reaction to make an attack against the attacker with your now unlocked Weapon.
 ### Armour Features
-**_Armour Master_**: You can use your Reaction to [[Blocking|block]] an attack you can see and that targets you with one of the [[Armour#Armour Pieces|Armour pieces]] you wear, that you have Training with, and that can plausibly be moved to [[Blocking|block]] the incoming attack, using a [[Blocking|Blocking Modifier]] of +6. When blocking this way successfully, the damage of the attack is not negated completely, but the Damage Reduction of the used [[Armour#Armour Pieces|Armour piece]] is doubled against it.
+**_Armour Master_**: You can use your Reaction to [[Blocking|block]] an attack you can see and that targets you with one of the [[Armour#Armour Pieces|Armour pieces]] you wear, that you have Training with, and that can plausibly be moved to [[Blocking|block]] the incoming attack, using a [[Blocking|Blocking Modifier]] of +6 and your Strength or Dexterity modifier (your choice). When successfully [[Blocking|blocking]] an attack this way, the [[AC-less Defence#Damage Reduction|Damage Reduction]] of the used [[Armour#Armour Pieces|Armour piece]] is doubled against it.
 
-If you have Proficiency in [[Blocking]], you also add your Proficiency Bonus to your Damage Reduction against this attack. If you have Expertise in [[Blocking]], you add it twice instead.
+If you have Proficiency in [[Blocking]], you also add your Proficiency Bonus to your [[AC-less Defence#Damage Reduction|Damage Reduction]] against this attack. If you have Expertise in [[Blocking]], you add it twice instead.
 
-**_Defence_**: You gain an additional +1 bonus to Damage Reduction on all body parts covered in [[Armour]] you are trained with.
+**_Defence_**: You gain an additional +1 bonus to [[AC-less Defence#Damage Reduction|Damage Reduction]] on all body parts covered in [[Armour]] you are trained with.
 
 **_Heavy Armour Training_**: Requires Training with Medium [[Armour]]. You gain Training with Heavy [[Armour]].
 
