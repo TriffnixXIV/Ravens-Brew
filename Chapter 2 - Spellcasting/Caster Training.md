@@ -127,9 +127,9 @@ The rules for [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthc
 
 **_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
 ### Overcasting Features
-**_By Any Means_**: When you [[Overcasting|Overcast]] and fail on the [[Overcasting|Overcast]] save, you can choose to reroll the save again as often as you wish until you succeed, taking the [[Overcasting|Overcast]] damage again each time you do so.
+**_By Any Means_**: When you fail an [[Overcasting|Overcast]] save, you can choose to reroll the save again as often as you wish until you succeed, taking the [[Overcasting|Overcast]] damage again each time you do so.
 
-**_Defiance_**: You gain the following benefits:
+**_Defiance_**: Incompatible with _Limitbreaker_. You gain the following benefits:
 - When you succeed on an [[Overcasting|Overcast]] save, the [[Overcasting|Overcast]] damage you take is halved.
 - [[Overcasting|Overcast]] damage you take no longer ignores your Resistances and Immunities.
 
@@ -137,7 +137,7 @@ The rules for [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthc
 
 **_Hardened Conduits_**: You gain a bonus to your [[Overcasting|Overcast]] saves equal to your Constitution modifier (at least 1).
 
-**_Limitbreaker_**: Requires _By Any Means_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
+**_Limitbreaker_**: Requires _By Any Means_. Incompatible with _Defiance_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
 
 If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the [[Overcasting|Overcast]] damage you took.
 

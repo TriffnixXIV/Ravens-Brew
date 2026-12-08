@@ -17,6 +17,7 @@
 - changed _Keen Gestures_ to only apply to a selection of spells.
 - changed _Money Shot_ to one free use per Long Rest. Otherwise, using it gives 1 Exhaustion level or 3 Weavestrain stacks now. Made it require _Emphasis_ and moved it to the Spell check feature section.
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
+- changed _Defiance_ and _Limitbreaker_ to be incompatible.
 - changed _Hyperfocus_ to cost action economy and movement.
 #### [[Classes]]
 - changed the Wizard's new _Weavebond_ feature to give _Temporary Spell Points_ instead of making the casting cheaper.
