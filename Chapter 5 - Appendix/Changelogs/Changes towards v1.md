@@ -13,6 +13,7 @@
 #### [[Spells]]
 - Changed _[[Spells#Amplify|Amplify]]_ to give a bonus to damage or healing instead of upcasting.
 - Changed _[[Spells#Counterspell|Counterspell]]_ and _[[Spells#Dispel Magic|Dispel Magic]]_ to be more dicey.
+- Changed [[Spells#Spells with adjusted Upcasting|upcasting adjustments]] to cheapen single-target one-instance damage spell upcasting less.
 #### [[Caster Training]]
 - updated _Gambler_ and _Volatile Casting_ wording to fit with Spell checks better.
 - changed _Keen Gestures_ to use action economy to upcast instead of giving a bonus to Spell checks.

@@ -295,32 +295,18 @@ _Upcasting_: For every additional [[Spell Points|Spell Point]] spent, your [[Spe
 The following only states the changes to the spells [[Upcasting]]. The rest of the spell remains unchanged.
 
 Roughly, the changes are as follows:
-- If a non-cantrip spell targets a single creature and only deals damage once, it now uses one additional damage die for every additional 2 [[Spell Points]] spent if it needed 3 before.
+- If a non-cantrip spell targets a single creature, deals Necrotic damage and only deals damage once, it now uses one additional damage die for every additional 2 [[Spell Points]] spent if it needed 3 before.
 - If a spells [[Upcasting]] bonus for 3 [[Spell Points]] can be roughly divided to be scaled by one or two [[Spell Points|Spell Point]] increments instead, it now is.
 - If a scalable spell couldn't be [[Upcasting|upcast]] before, it now can be.
 #### Aid
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, each target gains another 2 Hit Points.
 #### Animal Messenger
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, the spells duration increases by 16 hours.
-#### Armour of Agathys
-_Upcast_: For every additional [[Spell Points|Spell Point]] spent, the Cold damage increases by 2 and you gain an additional 2 Temporary Hit Points.
 #### Aura of Vitality
 _Upcast_: For every additional 3 [[Spell Points]] spent, the healing increases by 1d6.
-#### Bane
-_Upcast_: For every additional 2 [[Spell Points]] spent, you can target another creature.
-#### Banishing Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d10.
 #### Blade Ward
 _Upcast_: For every additional 4 [[Spell Points]] spent, the attacker subtracts another 1d4.
-#### Bless
-_Upcast_: For every additional 2 [[Spell Points]] spent, you can target another creature.
 #### Blight
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
-#### Blinding Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
-#### Blindness/Deafness
-_Upcast_: For every additional 2 [[Spell Points]] spent, you can target another creature.
-#### Circle of Death
 _Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
 #### Conjure Minor Elementals
 _Upcast_: For every additional 4 [[Spell Points]] spent, the damage increases by 1d8.
@@ -333,51 +319,35 @@ _Upcast_: For every additional [[Spell Points|Spell Point]] spent, another piece
 #### Create Undead
 _Upcast_: For every additional 3 [[Spell Points]] spent, you can animate or reassert control over one additional Ghoul. If you've spent at least 6 additional [[Spell Points]], you can animate or reassert control over one Ghast or Wight instead of two Ghouls each. If you've spent at least 9 additional [[Spell Points]], you can animate or reassert control over one Mummy instead of three Ghouls each.
 #### Crusaders Mantle
-_Upcast_: For every additional 4 [[Spell Points]] spent, the bonus damage increases by 1d4.
+_Upcast_: For every additional 6 [[Spell Points]] spent, the bonus damage increases by 1d4.
 #### Delayed Blast Fireball
 _Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Destructive Wave
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d6.
 #### Disintegrate
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, the damage increases by 1d6.
-#### Dissonant Whispers
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Divine Favor
 _Upcast_: For every additional 4 [[Spell Points]] spent, the damage increases by 1d4.
-#### Divine Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
 #### Elemental Weapon
 _Upcast_: For every additional 6 [[Spell Points]] spent, the bonus to attack rolls increases by 1 and the bonus damage increases by 1d4.
-#### False Life
-_Upcast_: For every additional [[Spell Points|Spell Point]] spent, you gain 2 additional Temporary Hit Points.
 #### Finger of Death
-_Upcast_: For every additional [[Spell Points|Spell Point]] spent, the damage increases by 1d8.
+_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
 #### Fire Shield
 _Upcast_: For every additional 4 [[Spell Points]] spent, the damage increases by 1d8.
 #### Fire Storm
-_Upcast_: For every additional 2 [[Spell Points]] spent, you can place one additional cube.
+_Upcast_: For every additional 3 [[Spell Points]] spent, you can place one additional cube.
 #### Fount of Moonlight
 _Upcast_: For every additional 4 [[Spell Points]] spent, the damage increases by 1d6.
-#### Guiding Bolt
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Harm
-_Upcast_: For every additional [[Spell Points|Spell Point]] spent, the damage increases by 1d6.
+_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Heal
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, the healing increases by 5.
-#### Hellish Rebuke
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d10.
 #### Incendiary Cloud
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
-#### Magic Missile
-_Upcast_: For every additional 2 [[Spell Points]] spent, the spell creates one more dart.
+_Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d8.
 #### Mass Heal
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, the healing increases by 20.
-#### Melf's Acid Arrow
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d4 each.
 #### Meteor Swarm
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d6 each.
-#### Mind Spike
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
 #### Mordenkainen's Faithful Hound
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d8.
 #### Mordenkainen's Sword
@@ -385,17 +355,11 @@ _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by
 #### Power Word Fortify
 _Upcast_: For every additional [[Spell Points|Spell Point]] spent, the amount of Temporary Hit Points increases by 5.
 #### Power Word Kill
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d12.
-#### Ray of Sickness
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d8.
+_Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d12.
 #### Regenerate
-_Upcast_: For every additional 2 [[Spell Points]] spent, the healing increases by 1d8.
+_Upcast_: For every additional 3 [[Spell Points]] spent, the healing increases by 1d8.
 #### Resistance
 _Upcast_: For every additional 4 [[Spell Points]] spent, the damage is reduced by an additional 1d4.
-#### Shining Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
-#### Staggering Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Steel Wind Strike
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d10.
 #### Sunbeam
@@ -404,11 +368,7 @@ _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d6.
 #### Synaptic Static
 _Upcast_: For every additional 3 [[Spell Points]] spent, the damage increases by 1d6.
-#### Thunderous Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
 #### Weird
 _Upcast_: For every additional 3 [[Spell Points]] spent, the initial damage increases by 1d10. For every additional 6 [[Spell Points]] spent, the repeated damage increases by 1d10.
 #### Witch Bolt
-_Upcast_: For every additional 2 [[Spell Points]] spent, the initial damage increases by 1d12. For every additional 4 [[Spell Points]] spent, the repeated damage increases by 1d12.
-#### Wrathful Smite
-_Upcast_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d6.
+_Upcast_: For every additional 3 [[Spell Points]] spent, the initial damage increases by 1d12. For every additional 6 [[Spell Points]] spent, the repeated damage increases by 1d12.
