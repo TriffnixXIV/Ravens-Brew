@@ -74,7 +74,7 @@ When successfully blocking an attack with this Buckler, the damage of the attack
 #### Ritual Dagger
 _Rare Dagger (Requires Attunement)_
 
-When you cast a spell as a ritual and hold this Dagger during the casting time, you gain an additional bonus of +5 to that spells [[Spell Check|Spell check]]. 
+When you cast a spell as a ritual and hold this Dagger during the casting time, you gain an additional bonus of +5 to that spells [[Spell Check|Spell checks]].
 ### Other Magic Items
 #### Bongo of Mist
 _Rare Bardic Focus (Drum)_
