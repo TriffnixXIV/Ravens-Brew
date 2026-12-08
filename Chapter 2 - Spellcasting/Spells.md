@@ -1,16 +1,16 @@
 Here, you'll find all new spells and spell changes. These spell changes are meant to bring spells in line with the new mechanics, such as [[Spell Check|Spell checks]], [[AC-less Defence]] and [[Conditions#Wounded|wounds]]. They also work as examples for how spell levels and spell slots are converted to [[Spell Points]]. The new spells are introduced to interact with the new mechanics.
 ### New Spells
 #### Amplify
-_Transmutation (Bard, Sorcerer, Warlock, Wizard)_
+_Transmutation (Bard, Cleric, Druid, Sorcerer, Warlock, Wizard)_
 - Cost: 0 [[Spell Points]].
-- Casting Time: Reaction, which you take when you see a spell being cast.
+- Casting Time: Reaction, which you take when you see a spell being cast or a spell attack being made.
 - Range: 30 feet.
 - Components: V, S.
 - Duration: Instantaneous.
 
-You amplify a spell with your own magical prowess. Make a [[Spell Check|Spell check]]. If the result exceeds 10 + the spells cost, the spell is [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Spellcasting ability modifier (at least 1) at no additional cost.
+You amplify a spell or spell attack with your own magical prowess. The next healing transferred or damage dealt by that spell gains a bonus equal to your Spellcasting ability modifier (at least 1).
 
-_Upcasting_: Every additional [[Spell Points|Spell Point]] spent on this spell is used to [[Upcasting|upcast]] the target spell regardless of whether you succeed on the check above.
+_Upcasting_: For every additional 3 [[Spell Points]] spent, the damage or healing bonus increases by 1d6.
 #### Assist
 _Enchantment (Bard, Cleric, Druid)_
 - Cost: 0 [[Spell Points]].

@@ -14,7 +14,6 @@
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?
-- change _Amplify_ to give a flat damage/healing buff?
 - turn Overcast Saves into Spell checks?
 	- circumvents automatic save success through _Mage Slayer_.
 - add more drawbacks to Overcasting without a chance of failure?
