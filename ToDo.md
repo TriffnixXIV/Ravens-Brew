@@ -11,6 +11,8 @@
 - [[Spell Check]]: decide: roll or make a check? Align accordingly.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 ### Undecided
+- add Training Feature that incentivizes using different Reactions.
+- add Training Feature that allows someone to disengage 5 feet for every 5 a defensive reaction is successful by.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?
