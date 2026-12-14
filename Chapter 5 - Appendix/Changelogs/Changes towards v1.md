@@ -15,13 +15,15 @@
 - changed Spell checks to only be rolled on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
 - removed a passage about free out-of-combat casting from the _[[Classes#Warlock|Warlock]]_ accordingly.
 #### [[Caster Training]]
+- changed _Flow_ to give a bonus to Spell checks that increases with frequency of Spell Point expenditure.
 - updated _Gambler_ and _Volatile Casting_ wording to fit with Spell checks better.
-- changed _Keen Gestures_ to use action economy to upcast instead of giving a bonus to Spell checks.
+- changed _Keen Gestures_ to only apply to spell attacks.
 - changed _Insistence_ to run parallel to _By Any Means_, using Weavestrain as cost.
 - removed _Jack Up_, because it is too potent and mechanically flat.
 - changed _Letting Go_ to give more Advantage.
 - changed _Reliable Casting_ to work universally again. It now offers to forgo the roll to take a roll of 8. Removed the incompatibility with _Volatile Casting_.
-- removed _Money Shot_, because being able to regularly force Critical Hits is too strong.
+- removed _Money Shot_, because being able to regularly force Critical Hits is strictly better than what a Divination Wizard can offer with his Portent dice.
+- changed _Recast_ to give a free upcast instead of dramatically reducing cost.
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
 - changed _Defiance_ and _Limitbreaker_ to be incompatible.
 - changed _Hyperfocus_ to cost action economy and movement.
