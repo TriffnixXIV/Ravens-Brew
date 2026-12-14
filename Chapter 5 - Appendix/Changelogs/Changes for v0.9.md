@@ -20,7 +20,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - added [[Spells#Aura of Amplification|Aura of Amplification]] to temporarily increase [[Spell Limits#Casting Limit|Casting Limits]] and allow free [[Upcasting]].
 - changed [[Spells#Counterspell|Counterspell]] and [[Spells#Dispel Magic|Dispel Magic]] slightly to benefit more from being cheapened.
 - made some wordings more consistent.
-#### [[Sunken Spells & Depthcasting]]
+#### Sunken Spells & Depthcasting
 - reworded _Depthcasting_ a bit to be in line with other similar passages.
 #### [[Classes#Warlock|Warlock]]
 - properly adjusted the Pact Magic table to fit the Spellcasting Table.
@@ -49,7 +49,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - renamed Other Combat Changes to [[Actions#Grappling & Shoving|Grappling & Shoving]], as nothing else is in there.
 - mentions the Spellcasting changes in the [[Content Overview]] now.
 #### [[Spellcasting]]
-- moved [[Spell Points]], [[Spell Limits]], [[Upcasting]] and [[Sunken Spells & Depthcasting]] to their own chapters.
+- moved [[Spell Points]], [[Spell Limits]], [[Upcasting]] and Sunken Spells & Depthcasting to their own chapters.
 - rephrased the introduction a bit.
 - introduced a Caster Proficiency Bonus that depends on the spellcaster level, but otherwise mirrors the regular Proficiency Bonus progression.
 - adjusted [[Spell Limits]] to properly fit thirdcaster scaling.

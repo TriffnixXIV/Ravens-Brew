@@ -96,12 +96,13 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 **_Wounding Effect_**: When you damage a target through a spell that required a Dexterity or Constitution saving throw and the target failed that saving throw by 10 or more, one of the targets body parts of your choice that is no more than three size categories smaller than the target is [[Conditions#Wounded|wounded]].
 ### Spell Point & Spell Limit Features
-**_Cheapskate_**: Choose one of your spells. When your Spellcaster level exceeds its [[Spell Points|Spell Point]] cost, its cost is reduced by your Caster Proficiency Bonus. The following rules also apply:
-- _Restraint_: Your [[Spell Points|Spell Point]] maximum decreases by your Spellcaster level.
-- _Depthcasting_: If the casting cost is reduced to below 0 this way, the rules for [[Sunken Spells & Depthcasting]] apply.
-- _Impermanence_: If you reduce the cost of a spell that restores Hit Points to 1 [[Spell Points|Spell Point]] or less, it only gives Temporary Hit Points when cast at reduced cost. Similarly, if you reduce the cost of a spell that permanently creates something to 1 [[Spell Points|Spell Point]] or less, the creation becomes temporary, too. In both cases, the effects vanish as soon as you cast the spell for 1 [[Spell Points|Spell Point]] or less again. If those spells are [[Upcasting|upcast]] to cost at least 2 [[Spell Points]], their effects return to normal.
-- _Example_: If you apply this feature to _Cure Wounds_ with a Caster Proficiency Bonus of +3, you can cast it for free to give the target 2d8+mod Temporary Hit Points, or [[Upcasting|upcast]] it by 3 [[Spell Points]], spending 3 [[Spell Points]] in total to restore the 4d8+mod Hit Points that would usually cost 6 [[Spell Points]].
-_Repeatable_: You can pick this feature multiple times, but only for different spells.
+**_Cheapskate_**: When you cast a spell that provides an option for [[Upcasting]] that can be inverted, you can choose to reduce the cost of the spell by the given increment to get the corresponding lessened effect.
+
+The following limitations apply:
+- _Not Too Low_: You can't decrease the spells cost by more than 6. If the cost would be reduced to below 0, it is reduced to 0 instead.
+- _No Infinite Growth_: You can't decrease the cost of a spell that provides healing or permanently creates something to below 3.
+
+_Example_: If [[Upcasting]] a spell by 3 [[Spell Points]] increases its damage by 1d8, you can choose to decrease its cost by 3 [[Spell Points]] and decrease its damage by 1d8.
 
 **_Cheat_**: When you spend [[Spell Points]], you can increase your [[Spell Limits#Casting Limit|Casting Limit]] by twice your Caster Proficiency Bonus until the start of your next turn. You can use this feature a number of times equal to your Caster Proficiency Bonus per Long Rest.
 
@@ -111,11 +112,13 @@ _Repeatable_: You can pick this feature multiple times.
 
 **_Hubris_**: Requires a spellbook. You may copy spells from spell scrolls or other spellbooks into your spellbook and prepare them even if their cost exceeds your [[Spell Limits#Preparation Limit|Preparation Limit]].
 
-**_Recast_**: When you cast a spell that you've already cast since the start of your last turn, you [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
+**_Knack_**: Choose one of your spells. When you cast this spell, it is automatically [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
 
-**_Trash Becomes Treasure_**: Your spells with a [[Spell Points|Spell Point]] cost of 0 or less have their cost reduced by your Caster Proficiency Bonus. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
+_Repeatable_: You can pick this feature multiple times, but only for different spells.
 
-The rules for [[Spellcasting#Sunken Spells & Depthcasting|Sunken Spells & Depthcasting]] apply.
+**_Recast_**: When you cast a spell that you've already cast since the start of your last turn, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to half the number of [[Spell Points]] you've spent on it last time, at no additional cost.
+
+**_Trash Becomes Treasure_**: When you cast a spell with a [[Spell Points|Spell Point]] cost of 0 or less, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
 
 **_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
 ### Overcasting Features

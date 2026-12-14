@@ -4,13 +4,12 @@ Spellcasting is fundamentally reworked:
 - [[Spellcasting Focus|Spellcasting Foci]] now determine which spell schools you can cast more powerfully.
 - [[Upcasting]] is adjusted to fit with [[Spell Points]] and to make cantrips upcastable.
 - [[Overcasting]] is introduced to go even further beyond with [[Upcasting]].
-- [[Sunken Spells & Depthcasting]] are introduced for cheapened spells.
 - [[Caster Training]] offers a bunch of feature options for casters to make them more distinct from level 1 onwards.
 - [[Spells]] are here, some new, some changed to fit with the changes above.
 #### Overview
 Firstly, casting a spell now uses [[Spell Points]] and [[Spell Limits]] instead of spell slots, secondly, spells now always require the caster to roll a [[Spell Check|Spell check]] that influences Spell attack rolls and replaces the Spell save DC to turn it into a contest, and thirdly, it is now possible to cast multiple spells a round and even [[Upcasting|upcast]] spells further than before through [[Overcasting]], though the spellcaster takes damage and risks [[Conditions#Weavestrain|Weavestrain]] by doing so.
 
-Additionally, Spellcasting has been supplemented with [[Caster Training]] to offer novel ways of interacting with spells and customize the character. The inner workings of [[Spellcasting Focus|Spellcasting Foci]] have been changed as well to make them and spells schools more relevant. Cantrips have been reworked to not scale automatically, instead, they can now be [[Upcasting|upcast]]. Also, [[Sunken Spells & Depthcasting]] have been introduced for automatic [[Upcasting]] on negative [[Spell Points|Spell Point]] costs, which are achievable through Caster Training.
+Additionally, Spellcasting has been supplemented with [[Caster Training]] to offer novel ways of interacting with spells and customize the character. The inner workings of [[Spellcasting Focus|Spellcasting Foci]] have been changed as well to make them and spells schools more relevant. Cantrips have been reworked to not scale automatically, instead, they can now be [[Upcasting|upcast]]. There are features that allow Cantrips to be [[Upcasting|upcast]] automatically.
 
 Some [[Spells]] have seen changes to fit with [[AC-less Defence]], and some spells have been changed to interact with [[Conditions#Wounded|Wounds]], as caused by [[Aimed Strikes]]. Similarly, the [[Rite of Regeneration]] has been added as a method of removing [[Conditions#Disabled|Disabilities]]. Some Spells have been changed to [[Upcasting|upcast]] better.
 
