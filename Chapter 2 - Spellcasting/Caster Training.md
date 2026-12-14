@@ -100,7 +100,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 The following limitations apply:
 - _Not Too Low_: You can't decrease the spells cost by more than 6. If the cost would be reduced to below 0, it is reduced to 0 instead.
-- _No Infinite Growth_: You can't decrease the cost of a spell that provides healing or permanently creates something to below 3.
+- _No Infinite Growth_: You can't decrease the cost of a spell that restores Hit Points or permanently creates something to below 3.
 
 _Example_: If [[Upcasting]] a spell by 3 [[Spell Points]] increases its damage by 1d8, you can choose to decrease its cost by 3 [[Spell Points]] and decrease its damage by 1d8.
 

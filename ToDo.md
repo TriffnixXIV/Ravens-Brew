@@ -20,7 +20,5 @@
 	- circumvents automatic save success through _Mage Slayer_.
 - add more drawbacks to Overcasting without a chance of failure?
 - balance watchlist: _Limitbreaker_, _Cheapskate_, _Keen Gestures_.
-	- limit _Cheapskate_ to damaging spells?
-	- remove _Keen Gestures_?
 - make AoE upcasting more expensive?
 - do something about saving throw scaling issues?
