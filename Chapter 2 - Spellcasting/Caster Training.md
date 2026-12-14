@@ -20,7 +20,7 @@ _Repeatable_: You can pick this feature multiple times, but only with different 
 
 **_Emphasis_**: When you roll a [[Spell Check|Spell check]], you can spend any number of [[Spell Points]] to improve the roll on the d20 by the number of [[Spell Points]] spent, up to a roll of 20. This can make the [[Spell Check|Spell check]] score a Critical Hit.
 
-**_Flow_**: When you make a [[Spell Check|Spell check]], you add 1 to it for every time you've spent [[Spell Points]] since the start of your last turn.
+**_Flow_**: When you roll a [[Spell Check|Spell check]], you gain a bonus to the check equal to the number of times you've spent [[Spell Points]] since the start of your last turn.
 
 **_Gambler_**: When you roll a [[Spell Check|Spell check]] for a spell attack or to determine the saving throw DC of a damaging spell, you can _gamble_, sacrificing the spells reliability and a bit of your vitality to make it deal more damage. When you _gamble_, the following effects apply:
 - _Raised Stakes_: Roll any number of additional d4s (at least 1). You reduce the [[Spell Check|Spell check]] total by that result and take damage of the spells damage type equal to that result. For every d4 you rolled, the spells damage increases by one damage die.
