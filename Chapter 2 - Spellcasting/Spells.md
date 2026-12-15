@@ -277,7 +277,7 @@ _Abjuration (Sorcerer, Warlock, Wizard)_
 - Components: S.
 - Duration: Instantaneous.
 
-You attempt to interrupt a creature in the process of casting a spell. Make a [[Spell Check|Spell check]] with an additional bonus equal to half your Spellcasting ability score (at least 6). The target makes a [[Spell Check|Spell check]] for the spell they are casting with an additional bonus equal to the number of [[Spell Points]] they've spent on the spell. Compare your total to theirs. If yours exceeds theirs, their spell dissipates.
+You attempt to interrupt a creature in the process of casting a spell. Make a [[Spell Check|Spell check]] with an additional bonus equal to your Spellcasting ability score. The target makes a [[Spell Check|Spell check]] for the spell they are casting with an additional bonus equal to the number of [[Spell Points]] they've spent on the spell. Compare your total to theirs. If yours exceeds theirs, their spell dissipates.
 
 When their spell dissipates like this, it has no effect, and the Action, Bonus Action, or Reaction used to cast it is wasted. If it was cast with [[Spell Points]], the spent [[Spell Points]] are restored.
 
@@ -290,7 +290,7 @@ _Abjuration (Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Warlock, Wizard)_
 - Components: V, S.
 - Duration: Instantaneous.
 
-Choose one creature, object, or magical effect within range. Make a [[Spell Check|Spell check]] with an additional bonus equal to half your Spellcasting ability score (at least 6). For each ongoing spell on the target, the spells caster makes a [[Spell Check|Spell check]] with an additional bonus equal to the number of [[Spell Points]] they've spent on the spell. Compare your total to theirs. If yours exceeds theirs, the spell ends.
+Choose one creature, object, or magical effect within range. Make a [[Spell Check|Spell check]] with an additional bonus equal to your Spellcasting ability score. For each ongoing spell on the target, the spells caster makes a [[Spell Check|Spell check]] with an additional bonus equal to the number of [[Spell Points]] they've spent on the spell. Compare your total to theirs. If yours exceeds theirs, the spell ends.
 
 _Upcasting_: For every additional [[Spell Points|Spell Point]] spent, your [[Spell Check|Spell check]] bonus increases by 1.
 ### Spells with adjusted Upcasting
