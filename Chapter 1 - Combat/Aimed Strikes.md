@@ -6,7 +6,7 @@ Aimed Strikes are the response to this problem. They allow the attacker to trade
 
 The DM may decide to also tie other effects to specific parts, such as a Damage Reduction modifier, particular damage vulnerabilities, other conditions to save against and the like.
 
-**_Wound Save_**: When you are struck by an Aimed Strike, you must make a Constitution saving throw with a DC equal to the damage you took. If you succeed, nothing happens. If you fail, the targeted body part is [[Conditions#Wounded|Wounded]]. If you fail by 10 or more, it is [[Conditions#Disabled|Disabled]] instead.
+**_Wound Save_**: When you are struck by an Aimed Strike, you must make a Constitution saving throw with a DC equal to 10 or half the damage you took, whichever is highter, up to a maximum DC of 30. If you succeed, nothing happens. If you fail, the targeted body part is [[Conditions#Wounded|Wounded]]. If you fail by 10 or more, it is [[Conditions#Disabled|Disabled]] instead.
 
 **_Weakspots_**: Some creatures may have regions on their body that are especially vulnerable to attacks. Targeting these regions should be more difficult, but also yield more devastating results for the target.
 

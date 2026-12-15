@@ -3,7 +3,7 @@
 - added a multitude of links.
 - made the wording for checks, saves and Advantage/Disadvantage more consistent.
 #### [[Aimed Strikes]] & [[Conditions#Wounded|Wounds]]
-- changed Wound save DC to scale 1:1 with damage taken.
+- changed Wound save DC to cap at 30.
 - changed Wound saves to inflict Disabilities when the save is failed by 10 or more.
 - changed Wounds to be harder to treat.
 - changed the Wounding prefix to increase the Wound save DC by 5.
