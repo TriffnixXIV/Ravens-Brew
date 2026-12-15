@@ -1,6 +1,7 @@
 ### v0.9.6
 ### General
 - added a multitude of links.
+- made the wording for checks, saves and Advantage/Disadvantage more consistent.
 #### [[Blocking]] & [[Shields]]
 - changed the Block Reaction to not reduce damage to 0 automatically anymore. Instead, Shields now all have an inbuilt Blocking Power, similar to a weapon's Parrying Power.
 - removed the _Free Hand_ property due to an authorial misunderstanding that led to its mistaken introduction.

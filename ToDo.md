@@ -8,7 +8,6 @@
 - add [[Armour#Armour Pieces|Armour piece]] pricing examples.
 - make wound saves fail more quickly and scale more intuitively.
 - change wounds to not heal on every instance of healing.
-- [[Spell Check]]: decide: roll or make a check? Align accordingly.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 ### Undecided
 - add prices and primary trader locations to magic items?
