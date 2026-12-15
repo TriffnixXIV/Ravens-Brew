@@ -2,7 +2,7 @@ As explained in [[AC-less Defence]], the Armor Class of an Armour will be conver
 
 Armours that allowed the wearer to add their whole or parts of their Dexterity modifier to their Armor Class do not give additional Damage Reduction based on that Dexterity modifier. Instead, how much of the Dexterity modifier is added to [[Dodging]] checks is affected by the worn Armour.
 
-For example, a Leather Armour now gives +1 Damage Reduction and allows Dodging checks to be rolled without any drawback, while a Chain Shirt gives +3 Damage Reduction and limits the Dexterity modifier for Dodging checks to a maximum of +2.
+For example, a Leather Armour now gives +1 Damage Reduction and allows Dodging checks to be made without any drawback, while a Chain Shirt gives +3 Damage Reduction and limits the Dexterity modifier for Dodging checks to a maximum of +2.
 
 | Name                   | Type   | Damage Reduction | Dexterity Modifier Limit |
 | ---------------------- | ------ | ---------------- | ------------------------ |

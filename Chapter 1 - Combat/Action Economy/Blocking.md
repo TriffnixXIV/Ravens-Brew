@@ -12,6 +12,6 @@
 
 Make a Blocking check contesting the attack roll. If the result is at least as high as the attack roll, you successfully block the attack, reducing its damage by the [[Shields|Shield's]] Blocking Power.
 
-When trying to block a Critical Hit, you roll with Disadvantage.
+When trying to block a Critical Hit, you have Disadvantage.
 
 **_Reducing Damage to 0_**: If an attacks damage is reduced to 0 through a Block, it counts both as a hit and a miss.

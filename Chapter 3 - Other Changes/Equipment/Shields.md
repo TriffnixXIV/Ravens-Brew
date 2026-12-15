@@ -13,7 +13,7 @@
 - _Properties_: Depending on the shape, size and weight of the improvised Shield, the DM may say it uses one or multiple of the Shield Properties.
 - _Blocking Power_: An improvised Shield has a [[Blocking]] Power equal to twice its Damage Reduction. The improvised Shield takes damage as an [[Objects|object]], and if it is destroyed this way, you can no longer use it as an improvised Shield.
 ### Shield Properties
-**_Clunky_**: When wielding a Shield with the Clunky property, you roll Dexterity (Acrobatics) checks with Disadvantage.
+**_Clunky_**: When wielding a Shield with the Clunky property, you have Disadvantage on Dexterity (Acrobatics) checks.
 
 **_Heavy_**: When wielding a Shield with the Heavy property and your Strength score not being at least 13, you have Disadvantage on [[Blocking]] checks and your movement reduced by 5 ft. Additionally, [[Blocking]] checks with Heavy Shields can only be rolled with Strength.
 

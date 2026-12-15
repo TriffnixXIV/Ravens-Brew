@@ -16,24 +16,24 @@ Secondly, through this system, another layer of possible difference is establish
 - _Utility_: You add your Caster Proficiency Bonus to [[Spell Check|Spell checks]] that neither determine a saving throw DC nor are part of a spell attack.
 _Repeatable_: You can pick this feature multiple times, but only with different choices.
 
-**_Belay_**: When you roll a [[Spell Check|Spell check]] for a spell you've already rolled a [[Spell Check|Spell check]] for since the start of your last turn, you gain a bonus to the check equal to your Caster Proficiency Bonus if the total is worse than the total of the last one.
+**_Belay_**: When you make a [[Spell Check|Spell check]] for a spell you've already made a [[Spell Check|Spell check]] for since the start of your last turn, you gain a bonus to the check equal to your Caster Proficiency Bonus if the total is worse than the total of the last one.
 
-**_Emphasis_**: When you roll a [[Spell Check|Spell check]], you can spend any number of [[Spell Points]] to improve the roll on the d20 by the number of [[Spell Points]] spent, up to a roll of 20. This can make the [[Spell Check|Spell check]] score a Critical Hit.
+**_Emphasis_**: When you make a [[Spell Check|Spell check]], you can spend any number of [[Spell Points]] to improve the roll on the d20 by the number of [[Spell Points]] spent, up to a roll of 20. This can make the [[Spell Check|Spell check]] score a Critical Hit.
 
-**_Flow_**: When you roll a [[Spell Check|Spell check]], you gain a bonus to the check equal to the number of times you've spent [[Spell Points]] since the start of your last turn.
+**_Flow_**: When you make a [[Spell Check|Spell check]], you gain a bonus to the check equal to the number of times you've spent [[Spell Points]] since the start of your last turn.
 
-**_Gambler_**: When you roll a [[Spell Check|Spell check]] for a spell attack or to determine the saving throw DC of a damaging spell, you can _gamble_, sacrificing the spells reliability and a bit of your vitality to make it deal more damage. When you _gamble_, the following effects apply:
+**_Gambler_**: When you make a [[Spell Check|Spell check]] for a spell attack or to determine the saving throw DC of a damaging spell, you can _gamble_, sacrificing the spells reliability and a bit of your vitality to make it deal more damage. When you _gamble_, the following effects apply:
 - _Raised Stakes_: Roll any number of additional d4s (at least 1). You reduce the [[Spell Check|Spell check]] total by that result and take damage of the spells damage type equal to that result. For every d4 you rolled, the spells damage increases by one damage die.
 - _Risk_: When you roll a 1 on the d20 of the [[Spell Check|Spell check]] or its total is 0 or below, the spell ends without effect. If it was the only [[Spell Check|Spell check]] for this spell, the Action, Bonus Action, or Reaction you've used to cast it is wasted, and if it was also cast with [[Spell Points]], the spent [[Spell Points]] are restored.
 - _Reward_: When you roll a 20 on the d20 of the [[Spell Check|Spell check]] to determine a saving throw DC, it scores a Critical Hit regardless. Roll the damage dice twice and add them together to determine the damage.
 
-**_Insistence_**: When you roll a [[Spell Check|Spell check]], you can choose to reroll the check as often as you wish, gaining 1 [[Conditions#Weavestrain|Weavestrain]] level each time you do so. You can use this feature without gaining [[Conditions#Weavestrain|Weavestrain]] a number of times equal to your Caster Proficiency Bonus per Long Rest.
+**_Insistence_**: When you make a [[Spell Check|Spell check]], you can choose to reroll the check as often as you wish, gaining 1 [[Conditions#Weavestrain|Weavestrain]] level each time you do so. You can use this feature without gaining [[Conditions#Weavestrain|Weavestrain]] a number of times equal to your Caster Proficiency Bonus per Long Rest.
 
 **_Keen Gestures_**: When you make a spell attack for a spell that requires somatic components and each of your hands is either free or holds nothing except a [[Spellcasting Focus]] or the spells material components, you gain a bonus to the [[Spell Check|Spell check]] equal to your Dexterity modifier (at least 1).
 
 **_Letting Go_**: You gain the following benefits:
-- You roll [[Spell Check|Spell checks]] for spells that consume a material component with a specified cost with Advantage.
-- After rolling a [[Spell Check|Spell check]] for a spell that requires but doesn't consume a material component with a specified cost, you can make the spell consume the material component to reroll the [[Spell Check|Spell check]] with Advantage. From then on, you roll all remaining [[Spell Check|Spell checks]] for that spell with Advantage.
+- You have Advantage on [[Spell Check|Spell checks]] for spells that consume a material component with a specified cost.
+- After making a [[Spell Check|Spell check]] for a spell that requires but doesn't consume a material component with a specified cost, you can make the spell consume the material component to reroll the [[Spell Check|Spell check]] with Advantage. From then on, you have Advantage on all remaining [[Spell Check|Spell checks]] for that spell.
 
 **_Reliable Casting_**: When you are about to make a [[Spell Check|Spell check]], you can forgo rolling the d20 and treat the roll as an 8, adding your usual modifiers afterwards.
 

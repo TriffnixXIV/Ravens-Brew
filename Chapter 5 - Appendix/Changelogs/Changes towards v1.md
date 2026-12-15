@@ -14,7 +14,7 @@
 - added _Temporary Spell Points_, in parallel to Temporary Hit Points.
 #### [[Spell Check]]
 - rewritten the entire section.
-- changed Spell checks to only be rolled on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
+- changed Spell checks to only be made on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
 - removed a passage about free out-of-combat casting from the _[[Classes#Warlock|Warlock]]_ accordingly.
 #### [[Caster Training]]
 - changed _Flow_ to give a bonus to Spell checks that increases with frequency of Spell Point expenditure.
@@ -43,6 +43,8 @@
 - changed [[Conditions#Weavestrain|Weavestrain]] to be phrased more like Exhaustion. Also made a single level be more potent. Changed _Aura of Amplification_ accordingly.
 #### [[Magic Items]]
 - added _Adamantine ..._, _Silvered ..._ and _Sussur ..._ as new weapon prefixes.
+#### [[Surgery]]
+- removed a paragraph that mentioned Proficiency and Expertise with Surgery Tools, which no longer exists.
 ### v0.9.5
 #### General
 - reworded and added a few introductions.
@@ -56,7 +58,7 @@
 - removed the _Opportunist_ prerequisite from relevant features.
 - added a plausibility clause to _Armour Master_.
 #### [[Spell Check]]
-- repeated spell saving throws now work similar to other ongoing contests, requiring the Spell check to be rolled again each time.
+- repeated spell saving throws now work similar to other ongoing contests, requiring the Spell check to be made again each time.
 - added a paragraph about recasting spells without cost outside of combat, similar to the Warlocks free Eldritch Invocation spells.
 #### [[Upcasting]]
 - made cantrip upcasting its own subsection.
@@ -113,7 +115,7 @@
 - turned _Blind Fighting_ into _Spider Sense_ and changed it to be specifically against attacks.
 #### [[Spell Check]]
 - Spell checks no longer have the Proficiency Bonus added through a Spellcasting Focus.
-- Spell checks are now rolled with Disadvantage when a spell is not used with a Spellcasting Focus associated with its school.
+- Spell checks now have Disadvantage when a spell is not used with a Spellcasting Focus associated with its school.
 - Spell checks now replace all spell attack rolls.
 - _Counterspell_ can now counter singular spell attacks, but can no longer counter a spell with multiple spell attacks entirely through one cast.
 - removed the Spell save DC malus.
@@ -273,8 +275,8 @@
 #### [[Magic Items]]
 - Introduced new magical items interacting with the new rules.
 #### [[Shields]]
-- [[Blocking]] checks with Shields with the Light property can now only be rolled with Dexterity.
-- Blocking checks with Shields with the Heavy property can now only be rolled with Strength.
+- [[Blocking]] checks with Shields with the Light property can now only be made with Dexterity.
+- Blocking checks with Shields with the Heavy property can now only be made with Strength.
 #### [[Spell Scrolls]]
 - Added universal scrolls that can be used by all characters.
 - Rephrased spell scrolls a bit to fit the Spell Point system.

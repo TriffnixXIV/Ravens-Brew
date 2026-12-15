@@ -2,7 +2,7 @@ There are a few rules and mechanics in the base game that are changed in this se
 #### Cooperative Help Action
 There are a few situations where the Help Action would be a flavourful narrative means of giving an ally Advantage, but this is invalidated by there already being another source of Advantage for that roll. In those cases, a variant for the Help Action is needed to keep encouraging cooperative checks. Also, it should be kept in mind that Advantage should be something special that, at best, requires an alignment between the character and the context they find themselves in.
 
-**_Rule_**: Instead of granting an ally Advantage on an ability check through the use of the Help Action, you may instead choose to also roll the same ability check with your own modifiers. In that case, the highest of the totals between you and your ally is used to determine the result of the ability check. This way, other sources of Advantage can still apply.
+**_Rule_**: Instead of granting an ally Advantage on an ability check through the use of the Help Action, you may instead choose to also make the same ability check with your own modifiers. In that case, the highest of the totals between you and your ally is used to determine the result of the ability check. This way, other sources of Advantage can still apply.
 #### Narrative Patronage
 The bond between a Warlock and their Patron has long been a great source to build narrative around, even if this bond is mechanically rather unimportant. The following variant rule for the Warlocks Patronage can change this.
 

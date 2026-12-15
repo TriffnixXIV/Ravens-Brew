@@ -11,6 +11,7 @@
 - [[Spell Check]]: decide: roll or make a check? Align accordingly.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 ### Undecided
+- add prices and primary trader locations to magic items?
 - add Training Feature that incentivizes using different Reactions.
 - add Training Feature that allows someone to disengage 5 feet for every 5 a defensive reaction is successful by.
 - make [[Spellcasting Focus]] use Training like all other Equipment?

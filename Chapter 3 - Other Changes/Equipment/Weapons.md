@@ -4,7 +4,7 @@
 
 For example, you no longer start with Proficiency with the Weapons listed in your class description. Instead, you have Training with those Weapons.
 
-**_Weapon Attacks_**: When you attack with a Weapon you aren't trained with, you make the attack roll with Disadvantage. You add your ability modifier to attack rolls as usual, but you don't add your Proficiency Bonus to attacks made with Weapons you are trained with.
+**_Weapon Attacks_**: When you attack with a Weapon you aren't trained with, you have Disadvantage on the attack roll. You add your ability modifier to attack rolls as usual, but you don't add your Proficiency Bonus to attacks made with Weapons you are trained with.
 
 When you receive [[Martial Training]], you can choose the Accuracy feature to add your Proficiency Bonus to certain attack rolls again.
 

@@ -19,7 +19,7 @@ Additionally, all classes receive a new feature on level 5 that revolves around 
 - _Infectious Inspiration_: When you use your Bonus Action to give another creature Bardic Inspiration, you receive one Surge Die.
 - _In Tune_: When you use your Bonus Action to give another creature Bardic Inspiration, you can spend one of your Surge Dice instead of one of your Bardic Inspiration dice.
 #### College of Dance
-**_Level 3 - Dazzling Footwork - Unarmoured Defence_**: When you aren't wearing Armour or wielding a Shield, you can roll Charisma (Performance) instead of Dexterity (Acrobatics) when [[Dodging]], and you add both your Charisma modifier and your Dexterity modifier to the roll.
+**_Level 3 - Dazzling Footwork - Unarmoured Defence_**: When you aren't wearing Armour or wielding a Shield, you can make a Charisma (Performance) check instead of a Dexterity (Acrobatics) check when [[Dodging]], and you add both your Charisma modifier and your Dexterity modifier to the roll.
 #### College of Valor
 **_Level 3 - Combat Inspiration - Defence_**: When the creature is hit by an attack roll, that creature can use the Bardic Inspiration die instead of a Reaction to attempt to [[Blocking|block]], [[Parrying|parry]] or [[Dodging|dodge]] the attack. When doing so, the creature rolls the Bardic Inspiration die and adds the number rolled to the corresponding check, potentially causing the attack to miss or deal reduced damage.
 ### Cleric
@@ -94,7 +94,7 @@ Additionally, all classes receive a new feature on level 5 that revolves around 
 #### Beast Master
 **_Level 3 - Primal Companion_**: Instead of their AC value, your beast will have a Damage Reduction equal to 3 + your Wisdom modifier.
 #### Gloomstalker
-**_Level 15 - Shadowy Dodge_**: You roll [[Dodging]] checks with Advantage. After a dodge, you can teleport up to 30 feet to an unoccupied space you can see, regardless of whether the [[Dodging|dodge]] was successful or not.
+**_Level 15 - Shadowy Dodge_**: You have Advantage on [[Dodging]] checks. After a dodge, you can teleport up to 30 feet to an unoccupied space you can see, regardless of whether the [[Dodging|dodge]] was successful or not.
 #### Hunter
 **_Level 7 - Multiattack Defence_**: When you successfully [[Blocking|block]], [[Dodging|dodge]], or [[Parrying|parry]] a creatures attack, you can try to [[Blocking|block]], [[Dodging|dodge]], or [[Parrying|parry]] all following attacks made by the same creature against you this turn without using another Reaction.
 ### Rogue

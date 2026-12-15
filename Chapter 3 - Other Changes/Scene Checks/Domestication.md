@@ -8,9 +8,9 @@ Domestication is the go-to way to find new friends without having to interact wi
 
 **_Associated Skills_**: Animal Handling, Performance.
 
-**_Domestication_**: Domestication is done to a singular target creature and lead by one character, the domesticator, that rolls all the required rolls, and takes a few days, sometimes a few weeks. To successfully domesticate a creature, the domesticator must succeed on a Domestication check five times, rolling up to two per day. The difficulty is 10 + the Challenge Rating of the target creature.
+**_Domestication_**: Domestication is done to a singular target creature and lead by one character, the domesticator, that makes all the required checks, and takes a few days, sometimes a few weeks. To successfully domesticate a creature, the domesticator must succeed on a Domestication check five times, making up to two per day. The difficulty is 10 + the Challenge Rating of the target creature.
 
-When you use methods that particularly appeal to the target creature, you roll with Advantage.
+When you use methods that particularly appeal to the target creature, you have Advantage.
 
 After the five Domestication checks succeeded, the target is domesticated. It regards you as an ally and comes back to you from time to time. It roughly understands you, but does not follow any commands yet, and will not fight for you yet. To achieve this, the target must specifically be trained to follow each command.
 
@@ -24,4 +24,4 @@ _Rolling a 1_: When a 1 is rolled on the d20, the Domestication check automatica
 #### Affecting a Domestication
 **_Assisting a Domestication_**: Creatures that are proficient with one of the associated skills may give Advantage on the Domestication checks.
 
-**_Interrupting a Domestication_**: A Domestication can only be interrupted by an elongated absence of the domesticator or the death of the target creature. After not rolling a Domestication check for a week, the Domestication has to be started anew.
+**_Interrupting a Domestication_**: A Domestication can only be interrupted by an elongated absence of the domesticator or the death of the target creature. After not making a Domestication check for a week, the Domestication has to be started anew.

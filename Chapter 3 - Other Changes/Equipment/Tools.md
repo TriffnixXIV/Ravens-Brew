@@ -4,9 +4,9 @@
 
 **_Utilizing Tools_**: When using the Utilize option of a set of Tools, make the ability check with the given ability and choose a fitting skill. That skill determines whether your Proficiency Bonus is added to the roll or not.
 
-**_Tools as Requirements_**: Some ability checks require the use of Tools to be rolled at all. For example, it is not possible to use the Craft options of a set of Tools without using the Tools and having Training with those Tools.
+**_Tools as Requirements_**: Some ability checks require the use of Tools to be made at all. For example, it is not possible to use the Craft options of a set of Tools without using the Tools and having Training with those Tools.
 
-**_Improvised Tools_**: When you want to use a set of Tools you are trained with but don't have the necessary Tools on hand, you may use objects similar to the required Tools instead. In that case, you roll related ability checks with Disadvantage, and the needed time to craft an item is doubled.
+**_Improvised Tools_**: When you want to use a set of Tools you are trained with but don't have the necessary Tools on hand, you may use objects similar to the required Tools instead. In that case, you have Disadvantage on related ability checks, and the time needed to craft an item is doubled.
 
 **_Flexible DCs_**: Instead of using the fixed DC given in the base rules, some applications for the Utilize options of a set of Tools may call for different DCs. For example, some locks are more difficult to pick than others. In those cases, adjust the DC accordingly.
 #### Surgery Tools

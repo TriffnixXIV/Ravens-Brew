@@ -6,7 +6,7 @@ Grafting is a multi-purpose activity. When a creature has a [[Conditions#Disable
 
 **_Associated Skills_**: Sleight of Hand, Arcana, Nature, Medicine.
 
-**_Grafting_**: Grafting is done to a singular target creature, the graftee, and lead by one character, the grafter, that rolls all the required rolls, and takes roughly an hour. To successfully graft a body part onto the graftee, the grafter must succeed on a DC 25 Grafting check four times, utilizing Surgery Tools.
+**_Grafting_**: Grafting is done to a singular target creature, the graftee, and lead by one character, the grafter, that makes all the required checks, and takes roughly an hour. To successfully graft a body part onto the graftee, the grafter must succeed on a DC 25 Grafting check four times, utilizing Surgery Tools.
 
 After four Grafting checks succeeded, the body part or prosthetic is successfully grafted onto the graftee and [[Conditions#Wounded|Wounded]] until the target takes a long rest. Afterwards, the body part is healthy. Consult the subsection on [[Grafting#Results of Grafting|Results of Grafting]] for more details.
 
@@ -14,7 +14,7 @@ _Rolling a 20_: When a 20 is rolled on the d20, this Grafting check and the next
 
 **_Failing a Grafting check_**: A failed Grafting check does not make the graft fail. Instead, when a Grafting check fails, the graftee must succeed on a DC 15 Constitution saving throw to not take 1d4+1 Piercing damage and 1d4+1 Necrotic damage that can not be reduced.
 
-_Rolling a 1_: When a 1 is rolled on the d20, the Grafting check automatically fails. Instead of the consequences above, the target must roll a DC 20 Constitution saving throw, taking 4d4+4 Piercing damage and 4d4+4 Necrotic damage on a failed save, half as much on a successful one. This damage can not be reduced.
+_Rolling a 1_: When a 1 is rolled on the d20, the Grafting check automatically fails. Instead of the consequences above, the target must make a DC 20 Constitution saving throw, taking 4d4+4 Piercing damage and 4d4+4 Necrotic damage on a failed save, half as much on a successful one. This damage can not be reduced.
 #### Affecting a Grafting
 **_Anaesthesia_**: The Surgery Tools include anaesthetics that can make the graftee unresponsive, giving them the Unconscious condition. The following effects also apply:
 - The surgeon rolls an additional 1d4 on each Grafting check and adds the number rolled to the result.

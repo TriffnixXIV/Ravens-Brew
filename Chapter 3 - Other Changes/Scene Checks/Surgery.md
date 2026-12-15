@@ -6,9 +6,7 @@ When a creature has a [[Conditions#Disabled|disabled]] or malfunctioning body pa
 
 **_Associated Skills_**: Sleight of Hand, Nature, Medicine.
 
-**_Performing a Surgery_**: A Surgery is performed on a singular target creature and lead by one character, the surgeon, that rolls all the required rolls, and takes an hour. To successfully perform a Surgery, the surgeon must succeed on a DC 20 Surgery check three times, utilizing Surgery Tools.
-
-When you have Proficiency or Expertise in both Surgery Tools and an associated skill, you roll with Advantage.
+**_Performing a Surgery_**: A Surgery is performed on a singular target creature and lead by one character, the surgeon, that makes all the required checks, and takes an hour. To successfully perform a Surgery, the surgeon must succeed on a DC 20 Surgery check three times, utilizing Surgery Tools.
 
 After three Surgery checks succeeded, the treated body part is no longer disabled. Instead, it is wounded until the target takes a long rest. Afterwards, the body part is healthy again.
 
@@ -16,7 +14,7 @@ _Rolling a 20_: When a 20 is rolled on the d20, the Surgery succeeds without the
 
 **_Failing a Surgery check_**: A failed Surgery check does not make the Surgery fail. Instead, when a Surgery check fails, the target must succeed on a DC 15 Constitution saving throw to not take 1d4+1 Piercing damage that can not be reduced.
 
-_Rolling a 1_: When a 1 is rolled on the d20, the Surgery check automatically fails. Instead of the consequences above, the target must roll a DC 20 Constitution saving throw, taking 4d4+4 Piercing damage on a failed save, half as much on a successful one. This damage can not be reduced.
+_Rolling a 1_: When a 1 is rolled on the d20, the Surgery check automatically fails. Instead of the consequences above, the target must make a DC 20 Constitution saving throw, taking 4d4+4 Piercing damage on a failed save, half as much on a successful one. This damage can not be reduced.
 
 **_Anaesthesia_**: The Surgery Tools include anaesthetics that can make the target creature unresponsive, giving them the Unconscious condition. The following effects also apply:
 - The surgeon rolls an additional 1d4 on each Surgery check and adds the number rolled to the result.

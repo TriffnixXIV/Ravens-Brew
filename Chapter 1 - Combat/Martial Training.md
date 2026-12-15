@@ -120,7 +120,7 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 **_Wounding Critical_**: When you score a Critical Hit on an attack that is not an [[Aimed Strikes|Aimed Strike]], you may choose a body part to target regardless, forcing the target to roll a [[Aimed Strikes|Wound save]] as if the attack had been an [[Aimed Strikes|Aimed Strike]] against that body part.
 ### Reaction Features
-**_Pattern Recognition_**: Requires Proficiency in Perception. When you successfully [[Blocking|block]], [[Dodging|dodge]] or [[Parrying|parry]] the attack of a creature, you gain Advantage on your next [[Blocking]], [[Dodging]] or [[Parrying]] check against that same creature this combat.
+**_Pattern Recognition_**: Requires Proficiency in Perception. When you successfully [[Blocking|block]], [[Dodging|dodge]] or [[Parrying|parry]] the attack of a creature, you have Advantage on your next [[Blocking]], [[Dodging]] or [[Parrying]] check against that same creature this combat.
 
 **_Spider Sense_**: Requires Proficiency in Perception. You can treat attacks within 10 feet of you that you can't see as if you did see them, allowing you to react to them.
 #### Dodging Features
@@ -140,9 +140,9 @@ If you remain inside an area of effect that required another saving throw, make 
 
 **_Nimble Attack_**: Whenever you successfully dodge an attack with a [[Dodging|Dodge & Roll]], you can take a Free Reaction or Reaction mid-roll to make a ranged attack with one of your Weapons with the Finesse and Thrown properties against a creature of your choice within range that you can see.
 
-**_Prediction_**: Once per round, when you use a Reaction to [[Dodging|dodge]] an attack and roll the [[Dodging]] check with Advantage, you can [[Dodging|dodge]] another attack you can see before the start of your turn without using a Reaction. You have to use the lower die of the previous roll as the roll for the [[Dodging]] check.
+**_Prediction_**: Once per round, when you use a Reaction to [[Dodging|dodge]] an attack and have Advantage on the [[Dodging]] check, you can [[Dodging|dodge]] another attack you can see before the start of your turn without using a Reaction. You have to use the lower die of the previous roll as the roll for the [[Dodging]] check.
 
-**_Untraceable_**: When you successfully [[Dodging|dodge]] an attack, the next attack against you before the start of your next turn is rolled with Disadvantage.
+**_Untraceable_**: When you successfully [[Dodging|dodge]] an attack, the next attack against you before the start of your next turn has Disadvantage.
 #### Shield & Blocking Features
 **_Blocking Adept_**: You gain Proficiency in [[Blocking]].
 

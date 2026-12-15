@@ -91,7 +91,7 @@ This version introduced [[Martial Training]], starting with [[#v0.8]].
 - the Gloomstalker Rangers Shadowy Dodge now utilizes [[Dodging]].
 - removed the paragraph about the Hunters Uncanny Dodge, as the Hunter no longer has that feature.
 - the Hunter's Multiattack Defence is now cheaper.
-- the Rogue no longer gains Advantage on [[Dodging]] checks.
+- the Rogue no longer has Advantage on [[Dodging]] checks.
 - explicated how the Draconic Sorcerers AC is converted into Damage Reduction.
 #### [[Blocking]]
 - moved acquisition of Blocking Proficiency and Expertise to [[Martial Training]].

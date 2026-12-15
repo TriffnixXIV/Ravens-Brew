@@ -34,9 +34,9 @@ If you are a spellcaster, also follow these steps. Note your total spellcaster l
 #### Spells
 Go through your spells. Do the following for each:
 
-**_[[Spell Check|Spell checks]]_**: Note the bonus you have on the [[Spell Check|Spell check]] you now roll when casting it. The bonus is equal to the relevant spellcasting ability modifier.
+**_[[Spell Check|Spell checks]]_**: Note the bonus you have on the [[Spell Check|Spell checks]] you now make as part of this spell. The bonus is equal to the relevant spellcasting ability modifier.
 
-**_[[Spellcasting Focus]]_**: Note whether you have a [[Spellcasting Focus]] that is associated with the school of the spell. If you do not use one such [[Spellcasting Focus]] to cast the spell, you roll the [[Spell Check|Spell checks]] with Disadvantage.
+**_[[Spellcasting Focus]]_**: Note whether you have a [[Spellcasting Focus]] that is associated with the school of the spell. If you do not use one such [[Spellcasting Focus]] to cast the spell, you have Disadvantage on the [[Spell Check|Spell checks]].
 
 **_Spell Point Cost_**: Note how many [[Spell Points]] it costs. The [[Spell Points|Spell Point]] cost is equal to three times the spells level.
 

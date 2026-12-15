@@ -11,7 +11,7 @@
 | 13               | Adamantine          |
 **_Disabling Objects_**: Usually, objects are disabled as soon as their Hit Points reach 0. Some objects are especially vulnerable to being disabled through regular attacks though. Such objects will be damaged after the first damaging hit, impairing their functionality, and will be broken after the second one, disabling their functionality.
 
-**_Object Parts_**: Similar to how a body has body parts that can be targeted with [[Aimed Strikes]], objects may have object parts. However, unlike body parts, objects can't be [[Conditions#Wounded|wounded]] and don't roll Wound saves. Instead, when an object part is hit with an Aimed Strike and takes damage, it is damaged, impairing its functionality, and when it is hit again, it is broken, disabling its functionality.
+**_Object Parts_**: Similar to how a body has body parts that can be targeted with [[Aimed Strikes]], objects may have object parts. However, unlike body parts, objects can't be [[Conditions#Wounded|wounded]] and don't make Wound saves. Instead, when an object part is hit with an Aimed Strike and takes damage, it is damaged, impairing its functionality, and when it is hit again, it is broken, disabling its functionality.
 
 **_Repairing Objects_**: Damaged and broken objects can usually be fixed through the use of appropriate Tools or the Mending spell, restoring their functionality. This may not apply to magical objects.
 

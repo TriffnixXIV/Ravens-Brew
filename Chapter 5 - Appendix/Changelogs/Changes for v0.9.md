@@ -96,7 +96,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - changed free Eldritch Invocations spells to not spend [[Spell Points]] at all.
 - clarified that free Eldritch Invocations spells are cast with a number of [[Spell Points]] equal to your Warlock [[Spell Limits#Preparation Limit|Preparation Limit]].
 #### [[AC-less Defence]]
-- changed the Dodge Action to now give additional Reactions and Advantage on [[Dodging]] instead of imposing Disadvantage on attack rolls.
+- changed the Dodge Action to now give additional Reactions and Advantage on [[Dodging]] checks instead of imposing Disadvantage on attack rolls.
 - added more paragraphs to Damage Reduction and gave each distinct ruling a name.
 	- clarified that Damage Reduction only applies once per attack, not to each damage instance of an attack in case there are multiple instances or damage types dealt by that attack.
 	- described in which order damage of different types is reduced.
@@ -225,7 +225,7 @@ This version introduces the Spellcasting Rework, starting with [[#v0.9.a1|v0.9.a
 - reworked Spellcasting to work through [[Spellcasting#Spell Points|Spell Points]] instead of spell slots.
 - Spellcasting is now only limited by the [[Spell Limits#Casting Limit|Casting Limit]].
 - added [[Overcasting]] to allow breaking the [[Spell Limits#Casting Limit|Casting Limit]] in exchange for damage and a debuff.
-- you now roll a [[Spell Check|Spell check]] every time you cast a spell to determine how forceful it is, the first attack roll, and the save DC for the targets.
+- you now make a [[Spell Check|Spell check]] every time you cast a spell to determine how forceful it is, the first attack roll, and the save DC for the targets.
 #### [[Caster Training]]
 - introduced Caster Training as a parallel to Martial Training for Spellcasters.
 - merged multiple spellcasting-related Feats into Caster Training.

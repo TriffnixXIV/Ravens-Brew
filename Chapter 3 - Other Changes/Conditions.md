@@ -17,6 +17,6 @@ While you have the Weavestrain condition, you experience the following effects:
 - _Casting Limit Reduction_: Your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3 times your Weavestrain level. If your [[Spell Limits#Casting Limit|Casting Limit]] is reduced to below 0, you also have to [[Overcasting|Overcast]] when using spells with a [[Spell Points|Spell Point]] cost of 0.
 - _Removing Weavestrain Levels_: Finishing a Short Rest removes one of your Weavestrain levels. Finishing a Long Rest removes a number of Weavestrain levels equal to your Caster Proficiency Bonus.
 ### Wounded
-A Wounded body part is more difficult to use. D20 Tests that rely on that body part are rolled with Disadvantage. If a body part is Wounded and receives another wound, it becomes Disabled instead.
+A Wounded body part is more difficult to use. D20 Tests that rely on that body part have Disadvantage. If a body part is Wounded and receives another wound, it becomes Disabled instead.
 
 A wound can be treated through healing of any kind. One instance of healing removes one wound, while being restored to full hit points removes all wounds. A wound can also be treated through a DC10 Wisdom (Medicine) check, or through one use of a Healers Kit.
