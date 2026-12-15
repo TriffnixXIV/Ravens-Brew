@@ -10,4 +10,4 @@
 
 **_Flexible DCs_**: Instead of using the fixed DC given in the base rules, some applications for the Utilize options of a set of Tools may call for different DCs. For example, some locks are more difficult to pick than others. In those cases, adjust the DC accordingly.
 #### Surgery Tools
-Surgery Tools are a new type of Artisan's Tools that are used in [[Surgery]] and [[Grafting]]. Cost: 30 GP. Ability: Intelligence. Skills: Sleight of Hand, Nature, Medicine. Weight: 4 lb. Utilize: [[Surgery|Treat disabled body part]], [[Grafting]].
+Surgery Tools are a new type of Artisan's Tools that are used in [[Surgery]] and [[Grafting]]. Cost: 30 GP. Ability: Intelligence. Skills: Sleight of Hand, Nature, Medicine. Weight: 4 lb. Utilize: [[Surgery|Treat Disability]], [[Conditions#Wounded|Treat Wound]], [[Grafting]].

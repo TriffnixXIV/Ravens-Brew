@@ -17,6 +17,11 @@ While you have the Weavestrain condition, you experience the following effects:
 - _Casting Limit Reduction_: Your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3 times your Weavestrain level. If your [[Spell Limits#Casting Limit|Casting Limit]] is reduced to below 0, you also have to [[Overcasting|Overcast]] when using spells with a [[Spell Points|Spell Point]] cost of 0.
 - _Removing Weavestrain Levels_: Finishing a Short Rest removes one of your Weavestrain levels. Finishing a Long Rest removes a number of Weavestrain levels equal to your Caster Proficiency Bonus.
 ### Wounded
-A Wounded body part is more difficult to use. D20 Tests that rely on that body part have Disadvantage. If a body part is Wounded and receives another wound, it becomes Disabled instead.
+A Wounded body part is more difficult to use. D20 Tests that rely on that body part have Disadvantage. If a body part is Wounded and receives another Wound, it becomes Disabled instead.
 
-A wound can be treated through healing of any kind. One instance of healing removes one wound, while being restored to full hit points removes all wounds. A wound can also be treated through a DC10 Wisdom (Medicine) check, or through one use of a Healers Kit.
+A Wounded body part can be treated through the following means:
+- You can use [[Spells#Cure Wounds|Cure Wounds]] to remove one or multiple Wounds.
+- You can use one minute and one use of a Healers Kit to remove a Wound.
+- You can use one minute and [[Tools#Surgery Tools|Surgery Tools]] to make a DC 15 Wisdom (Medicine) check. On a success, you remove a Wound, on a failure, the target must succeed on a DC 15 Constitution saving throw to not take 1d4+1 Piercing damage that can not be reduced.
+- Once per Long Rest during a Short Rest, you can spend a Hit Die to remove one of your Wounds.
+- When finishing a Long Rest, you can remove a number of your Wounds equal to your Constitution modifier (at least 1).

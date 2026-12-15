@@ -6,9 +6,7 @@ Aimed Strikes are the response to this problem. They allow the attacker to trade
 
 The DM may decide to also tie other effects to specific parts, such as a Damage Reduction modifier, particular damage vulnerabilities, other conditions to save against and the like.
 
-**_Wound Save_**: When you are struck by an Aimed Strike you must make a Constitution saving throw against half the attacks damage or 10, whichever is higher. If you succeed, nothing happens. Otherwise, the attack leaves the targeted body part [[Conditions#Wounded|Wounded]].
-
-If the damage is higher than twice your Constitution score or half your maximum Hit Points, whichever is lower, the targeted body part is Wounded on a successful save and [[Conditions#Disabled|Disabled]] on a failed save.
+**_Wound Save_**: When you are struck by an Aimed Strike, you must make a Constitution saving throw with a DC equal to the damage you took. If you succeed, nothing happens. If you fail, the targeted body part is [[Conditions#Wounded|Wounded]]. If you fail by 10 or more, it is [[Conditions#Disabled|Disabled]] instead.
 
 **_Weakspots_**: Some creatures may have regions on their body that are especially vulnerable to attacks. Targeting these regions should be more difficult, but also yield more devastating results for the target.
 
@@ -33,7 +31,7 @@ For example, when a Tiny Shield is held accordingly, it can give total cover to 
 | Crotch    | Fine       | 18     |
 | Leg       | Tiny       | 14     |
 | Foot      | Diminutive | 16     |
-**_Targeting Organs_**: Organs such as the heart, lungs, or the brain are considered to have total cover inside the body. This total must either be pierced or disabled through Aimed Strikes targeting it before the organs can be affected by an attack or targeted. When the damage of an Aimed Strike in an organs direction is high enough, the DM may decide that the organ has been struck regardless of its cover.
+**_Targeting Organs_**: Organs such as the heart, lungs, or the brain are considered to have total cover inside the body. This cover must either be pierced or disabled through Aimed Strikes targeting it before the organs can be affected by an attack or targeted. When the damage of an Aimed Strike in an organs direction is high enough, the DM may decide that the organ has been struck regardless of its cover.
 
 When an organ is hit, the damage should be increased by a significant amount, and disabling a vital organ should impose potent drawbacks. For the lungs, you might refer to the rules on Suffocation, for the brain, the target may have the Stunned condition, and for the heart, the target may repeatedly take damage and stacks of Exhaustion.
 ### Example Scenario

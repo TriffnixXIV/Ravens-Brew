@@ -2,6 +2,13 @@
 ### General
 - added a multitude of links.
 - made the wording for checks, saves and Advantage/Disadvantage more consistent.
+#### [[Aimed Strikes]] & [[Conditions#Wounded|Wounds]]
+- changed Wound save DC to scale 1:1 with damage taken.
+- changed Wound saves to inflict Disabilities when the save is failed by 10 or more.
+- changed Wounds to be harder to treat.
+- changed the Wounding prefix to increase the Wound save DC by 5.
+- changed _Cure Wounds_ to only remove one Wound, requiring Upcasting to remove multiple.
+- changed _Inflict Wounds_ to automatically inflict one Wound on a failed save, requiring Upcasting to inflict multiple.
 #### [[Blocking]] & [[Shields]]
 - changed the Block Reaction to not reduce damage to 0 automatically anymore. Instead, Shields now all have an inbuilt Blocking Power, similar to a weapon's Parrying Power.
 - removed the _Free Hand_ property due to an authorial misunderstanding that led to its mistaken introduction.

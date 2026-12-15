@@ -59,7 +59,7 @@ Reforged in the blue flames of burning sussur wood, this weapon or piece of ammu
 #### Wounding ...
 _Rare Melee Weapon or Piece of Ammunition_
 
-When this Weapon or piece of ammunition is used as part of an [[Aimed Strikes|Aimed Strike]] and deals damage, the Wound save DC equals the whole damage or 15, whichever is higher, instead.
+When this Weapon or piece of ammunition is used as part of an [[Aimed Strikes|Aimed Strike]] and deals damage, the Wound save DC is increased by 5.
 ### Shields
 Given the changes to [[Shields]] in this ruleset, they are in dire need of new magical variants. For example, the classic +X Shields no longer work as usual. Consider replacing +X Shields with their new variant described below.
 #### Shield, +2, +4 or +6

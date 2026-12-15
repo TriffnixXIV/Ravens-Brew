@@ -6,8 +6,6 @@
 	- move Aimed Strikes and Contests to Part 3?
 - add more [[Overcasting]] examples: Reactions & multi-Overcasting.
 - add [[Armour#Armour Pieces|Armour piece]] pricing examples.
-- make wound saves fail more quickly and scale more intuitively.
-- change wounds to not heal on every instance of healing.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 ### Undecided
 - add prices and primary trader locations to magic items?

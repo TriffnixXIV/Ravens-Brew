@@ -166,9 +166,9 @@ _Abjuration (Bard, Cleric, Druid, Paladin, Ranger)_
 - Components: V, S.
 - Duration: Instantaneous.
 
-A creature you touch regains a number of Hit Points equal to 2d8 plus your Spellcasting ability modifier and has all their [[Conditions#Wounded|wounds]] removed.
+A creature you touch regains a number of Hit Points equal to 2d8 plus your Spellcasting ability modifier and has one of their [[Conditions#Wounded|Wounds]] removed.
 
-_Upcasting_: For every additional 3 [[Spell Points]] spent, the healing increases by 2d8.
+_Upcasting_: For every additional 3 [[Spell Points]] spent, you can choose to increase the healing by 2d8 or remove one additional [[Conditions#Wounded|Wound]].
 #### Enlarge / Reduce
 _Transmutation (Bard, Druid, Sorcerer, Wizard)_
 - Cost: 6 [[Spell Points]].
@@ -211,11 +211,11 @@ _Necromancy (Cleric)_
 - Components: V, S.
 - Duration: Instantaneous.
 
-A creature you touch makes a Constitution saving throw, taking 3d10 Necrotic damage on a failed save or half as much damage on a successful one.
+A creature you touch makes a Constitution saving throw, taking 2d10 Necrotic damage on a failed save or half as much damage on a successful one.
 
-On a failed save, you may choose to convert any number of the damage dice into [[Conditions#Wounded|wounds]]. For every converted die, pick a body part that is not already [[Conditions#Wounded|Wounded]]. The body part is now [[Conditions#Wounded|Wounded]].
+On a failed save, choose one of the targets body parts that is not already [[Conditions#Wounded|Wounded]]. It is now [[Conditions#Wounded|Wounded]].
 
-_Upcasting_: For every additional 2 [[Spell Points]] spent, the damage increases by 1d10.
+_Upcasting_: For every additional 3 [[Spell Points]] spent, you can choose to increase the damage by 1d10 or inflict one additional [[Conditions#Wounded|Wound]].
 #### Mage Armour
 _Abjuration (Sorcerer, Wizard)_
 - Cost: 3 [[Spell Points]].
