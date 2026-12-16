@@ -112,13 +112,13 @@ _Repeatable_: You can pick this feature multiple times.
 
 **_Hubris_**: Requires a spellbook. You may copy spells from spell scrolls or other spellbooks into your spellbook and prepare them even if their cost exceeds your [[Spell Limits#Preparation Limit|Preparation Limit]].
 
-**_Knack_**: Choose one of your spells. When you cast this spell, it is automatically [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
+**_Knack_**: Choose one of your spells. When you cast it and your Spellcaster level exceeds its [[Spell Points|Spell Point]] cost, it is automatically [[Upcasting|upcast]] by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost.
 
 _Repeatable_: You can pick this feature multiple times, but only for different spells.
 
 **_Recast_**: When you cast a spell that you've already cast since the start of your last turn, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to half the number of [[Spell Points]] you've spent on it last time, at no additional cost.
 
-**_Trash Becomes Treasure_**: When you cast a spell with a [[Spell Points|Spell Point]] cost of 0 or less, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
+**_Trash Becomes Treasure_**: When you cast a spell with a [[Spell Points|Spell Point]] cost of 0, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
 
 **_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
 ### Overcasting Features
