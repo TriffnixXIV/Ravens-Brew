@@ -4,11 +4,10 @@
 - improve introductory texts and text flow throughout the book.
 	- reflavour Part 1 to center more around defence?
 	- move Aimed Strikes and Contests to Part 3?
-- add [[Armour#Armour Pieces|Armour piece]] pricing examples.
 - add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 - revisit all class features.
 ### Undecided
-- add prices and primary trader locations to magic items?
+- add feature graveyard?
 - add Training Feature that incentivizes using different Reactions.
 - add Training Feature that allows someone to disengage 5 feet for every 5 a defensive reaction is successful by.
 - make [[Spellcasting Focus]] use Training like all other Equipment?

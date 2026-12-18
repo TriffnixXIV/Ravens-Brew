@@ -15,3 +15,16 @@
 | Plate Armour           | Heavy  | 8                | max +0                   |
 
 Related to [[AC-less Defence]].
+### Armour Piece Costs
+
+| Body Part | Cost Percentage | Leather Armour | Splint Amour |
+| --------- | --------------- | -------------- | ------------ |
+| Full Body | 100%            | 10 GP          | 200 GP       |
+| Head      | 5%              | 5 SP           | 1 PP         |
+| Neck      | 5%              | 5 SP           | 1 PP         |
+| Arms      | 15%             | 15 SP          | 3 PP         |
+| Hands     | 5%              | 5 SP           | 1 PP         |
+| Torso     | 25%             | 25 SP          | 5 PP         |
+| Hips      | 20%             | 2 GP           | 4 PP         |
+| Legs      | 20%             | 2 GP           | 4 PP         |
+| Feet      | 5%              | 5 SP           | 1 PP         |

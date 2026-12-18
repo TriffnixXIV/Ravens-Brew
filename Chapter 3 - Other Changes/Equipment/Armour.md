@@ -33,6 +33,19 @@ The Damage Reduction of an Armour will usually only work against attacks that ar
 
 When purchasing an Armour set to cover only the torso and the hips, without additional Armour pieces, the costs should be roughly half of the full cost.
 
+You may use the following table as a rough reference, with example costs given for Leather Armour and Splint Armour:
+
+| Body Part | Cost Percentage | Leather Armour | Splint Amour |
+| --------- | --------------- | -------------- | ------------ |
+| Full Body | 100%            | 10 GP          | 200 GP       |
+| Head      | 5%              | 5 SP           | 1 PP         |
+| Neck      | 5%              | 5 SP           | 1 PP         |
+| Arms      | 15%             | 15 SP          | 3 PP         |
+| Hands     | 5%              | 5 SP           | 1 PP         |
+| Torso     | 25%             | 25 SP          | 5 PP         |
+| Hips      | 20%             | 2 GP           | 4 PP         |
+| Legs      | 20%             | 2 GP           | 4 PP         |
+| Feet      | 5%              | 5 SP           | 1 PP         |
 **_Wearing Armour Pieces without Training_**: When wearing an Armour piece of an Armour category you don't have the corresponding Armour Training for, you have Disadvantage on any D20 Test that relies on the body part covered by that Armour piece.
 
 **_Light Armour Pieces_**: These pieces require Light Armour Training to protect their body parts and count as Light Armour.

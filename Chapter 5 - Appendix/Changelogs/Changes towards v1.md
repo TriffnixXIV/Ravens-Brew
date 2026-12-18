@@ -47,12 +47,16 @@
 - changed _[[Spells#Counterspell|Counterspell]]_ and _[[Spells#Dispel Magic|Dispel Magic]]_ to be more dicey.
 - changed _[[Spells#Shield|Shield]]_ to only reduce damage by your Spellcasting ability score and be upcastable.
 - changed [[Spells#Spells with adjusted Upcasting|upcasting adjustments]] to cheapen single-target one-instance damage spell upcasting less.
+#### [[Armour]]
+- added a table with example prices for Armour Pieces.
 #### [[Classes]]
 - changed the Wizard's new _Weavebond_ feature to give _Temporary Spell Points_ instead of making the casting cheaper.
 #### [[Conditions]]
 - changed [[Conditions#Weavestrain|Weavestrain]] to be phrased more like Exhaustion. Also made a single level be more potent. Changed _Aura of Amplification_ accordingly.
 #### [[Magic Items]]
+- added prices and means of creation.
 - added _Adamantine ..._, _Silvered ..._ and _Sussur ..._ as new weapon prefixes.
+- changed the _Sturdy Buckler_ to _Sturdy Shield_, encompassing all Shields.
 #### [[Surgery]]
 - removed a paragraph that mentioned Proficiency and Expertise with Surgery Tools, which no longer exists.
 ### v0.9.5
