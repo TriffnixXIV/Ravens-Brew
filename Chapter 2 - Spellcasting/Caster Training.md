@@ -118,6 +118,8 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 
 **_Recast_**: When you cast a spell that you've already cast since the start of your last turn, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to half the number of [[Spell Points]] you've spent on it last time, at no additional cost.
 
+**_Spam_**: After spending [[Spell Points]], you gain 1 [[Spell Points#Temporary Spell Points|Temporary Spell Point]].
+
 **_Trash Becomes Treasure_**: When you cast a spell with a [[Spell Points|Spell Point]] cost of 0, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
 
 **_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
@@ -134,7 +136,9 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 
 **_Limitbreaker_**: Requires _By Any Means_. Incompatible with _Defiance_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
 
-If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the [[Overcasting|Overcast]] damage you took.
+If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the [[Overcasting|Overcast]] damage you took instead.
+
+**_Return on Investment_**: After successfully [[Overcasting]], you gain 1 [[Spell Points#Temporary Spell Points|Temporary Spell Point]] for every 3 [[Spell Points]] you've spent.
 
 **_Transmuted Retaliation_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, Radiant or Thunder. When you [[Overcasting|Overcast]], the [[Overcasting|Overcast]] damage is of the damage type you chose.
 ### Spellcasting Focus Features

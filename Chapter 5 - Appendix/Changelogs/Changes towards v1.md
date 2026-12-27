@@ -39,9 +39,11 @@
 - added _Knack_ to automatically upcast one chosen spell.
 - removed _Money Shot_, because being able to regularly force Critical Hits is strictly better than what a Divination Wizard can offer with his Portent dice.
 - changed _Recast_ to give a free upcast instead of dramatically reducing cost.
+- added _Spam_ to make peashooter builds even more enduring.
 - changed _Trash Becomes Treasure_ to automatically upcast instead of reducing cost, which is functionally identical in this case.
 - changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
 - changed _Defiance_ and _Limitbreaker_ to be incompatible.
+- added _Return on Investment_ to make Overcasting more affordable.
 - changed _Hyperfocus_ to cost action economy and movement.
 #### [[Spells]]
 - changed _[[Spells#Amplify|Amplify]]_ to give a bonus to damage or healing instead of upcasting.

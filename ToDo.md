@@ -4,18 +4,21 @@
 - improve introductory texts and text flow throughout the book.
 	- reflavour Part 1 to center more around defence?
 	- move Aimed Strikes and Contests to Part 3?
-- add a spell/feature or two that use [[Spell Points#Temporary Spell Points|Temporary Spell Points]].
 - revisit all class features.
 ### Undecided
 - add feature graveyard?
+- add drawback to casting 18+ Spell Point spells?
+	- automatic Weavestrain?
+	- to fit in with the limited number of spell slots in the base rules, the limitations on the Mystic Arcanum, and the limitations in the 2014DMG rules on Spell Points.
 - add Training Feature that incentivizes using different Reactions.
 - add Training Feature that allows someone to disengage 5 feet for every 5 a defensive reaction is successful by.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
 - add training features with level requirements / level requirements to some training features?
 - add training features that give more Reactions or interact with Surge Dice?
-- turn Overcast Saves into Spell checks?
+- turn Overcast Saves into Spell checks or Concentration checks?
 	- circumvents automatic save success through _Mage Slayer_.
+	- makes the save fit in better.
 - add more drawbacks to Overcasting without a chance of failure?
-- balance watchlist: _Limitbreaker_, _Cheapskate_, _Keen Gestures_.
+- balance watchlist: _Limitbreaker_, _Cheapskate_.
 - make AoE upcasting more expensive?
 - do something about saving throw scaling issues?
