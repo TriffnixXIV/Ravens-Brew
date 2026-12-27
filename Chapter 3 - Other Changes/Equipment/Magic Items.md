@@ -1,4 +1,6 @@
 With the changes in this ruleset, there are new stats and mechanics for magic items to interact with. In this section, some examples are given. Feel free to create your own magic items and adapt existing magic items as is appropriate.
+
+These item descriptions also feature a suggested price, which can, of course, vary depending on where and from which kind of merchant it is offered. Similarly, the context of a magic items creation is sketched out in its description.
 ### Armour
 [[Armour]] now gives Damage Reduction instead of modifying ones Armor Class. Magical +1 or +2 Armour sets will have this bonus apply to this Damage Reduction.
 
@@ -48,34 +50,34 @@ _Uncommon Weapon_
 
 This Weapon deals an additional 1d4 damage of a given type with attacks made with it.
 
-_Acquisition_: This evocation magic can be applied to a weapon within a day at a cost of roughly 250 GP. It is more commonly known to spellcasters that associate themselves with the damage type in question. 
+_Acquisition_: This evocation magic can be applied to a weapon within a day at a cost of roughly 250 GP. It is more commonly known to spellcasters that associate themselves with the damage type in question.
 #### Parrying ...
-_Uncommon Weapon_
+_Uncommon (+2), Rare (+5) or Very Rare (+10) Weapon (any)_
 
-This Weapon has an additional bonus to its Parrying Power of +10.
+This Weapon has an additional bonus to its Parrying Power, as determined by its rarity.
 
-_Acquisition_: This abjuration magic can be applied to a weapon within a day at a cost of roughly 400 GP. It is more commonly known to warmages and arcanists that associate with militias or the military.
+_Acquisition_: This abjuration magic can be applied to a Weapon within a day at a cost of roughly  250 GP for +2, 1000 GP for +5, and 5000 GP for +10. It is more commonly known to warmages and arcanists that associate with militias or the military.
 #### Silent ...
 _Uncommon Melee Weapon or Piece of Ammunition_
 
 Attacks made with this Weapon or piece of ammunition can't be perceived through sound.
 
-_Acquisition_: This illusion magic can be applied to a weapon within a day at a cost of roughly 150 GP, or to a piece of ammunition within an hour at a cost of roughly 20 GP. It is more commonly known to spellcasters that know the _Silence_ spell or that are associated with shadow or assassins.
+_Acquisition_: This illusion magic can be applied to a Weapon within a day at a cost of roughly 150 GP, or to a piece of ammunition within an hour at a cost of roughly 20 GP. It is more commonly known to spellcasters that know the _Silence_ spell or that are associated with shadow or assassins.
 #### Silvered ...
 _Common Melee Weapon or Piece of Ammunition_
 
-An alchemical process has bonded silver to this weapon or piece of ammunition. Whenever it hits a creature that is shape-shifted, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
+An alchemical process has bonded silver to this Weapon or piece of ammunition. Whenever it hits a creature that is shape-shifted, one of the damage dice is added to the dice pool an additional time and the lowest die result is ignored.
 
-_Acquisition_: A weapon can be silvered within an hour at a cost of roughly 50 GP, a piece of ammunition within six minutes at a cost of roughly 5 GP. The required alchemical process is known mostly to alchemists, and occasionally to more highbrow smiths.
+_Acquisition_: A Weapon can be silvered within an hour at a cost of roughly 50 GP, a piece of ammunition within six minutes at a cost of roughly 5 GP. The required alchemical process is known mostly to alchemists, and occasionally to more highbrow smiths.
 #### Sussur ...
 _Rare Melee Weapon or Piece of Ammunition_
 
-Reforged in the blue flames of burning sussur wood, this weapon or piece of ammunition is imbued with antimagical properties. It gains the following benefits:
+Reforged in the blue flames of burning sussur wood, this Weapon or piece of ammunition is imbued with antimagical properties. It gains the following benefits:
 - Whenever it deals damage to a target that has [[Spell Points]], the target loses one [[Spell Points|Spell Point]] for every 10 damage it took.
 - Whenever it inflicts a [[Conditions#Wounded|Wound]] or [[Conditions#Disabled|Disability]] through an [[Aimed Strikes|Aimed Strike]], the target can't cast spells, can't take the Magic action and can't spend [[Spell Points]] until the end of its next turn.
 - Once per Long Rest, as a Bonus Action, its antimagical properties can be strengthened to make the next hit inflict 3 [[Conditions#Weavestrain|Weavestrain]] levels.
 
-_Acquisition_: A weapon or 10 pieces of ammunition can be reforged by a skilled blacksmith within two hours at a cost of roughly 1000 GP. Sussur wood only occurs in the Underdark, making these weapons more commonly traded there.
+_Acquisition_: A Weapon or 10 pieces of ammunition can be reforged by a skilled blacksmith within two hours at a cost of roughly 1000 GP. Sussur wood only occurs in the Underdark, making these weapons more commonly traded there.
 #### Wounding ...
 _Rare Melee Weapon or Piece of Ammunition_
 
@@ -113,4 +115,4 @@ When you play this bongo, a thin silvery mist surrounds you. Additionally, this 
 
 Once per morning, you can play this bongo for ten minutes, restoring it to five charges. If you're doing so while engulfed by fog, the bongo gains two additional charges.
 
-_Acquisistion_: This magic item can be bought from some nomadic instrument traders at a cost of roughly 750 GP. Bongos can only gain this magic through a four hour long ritual dance performed by a bard entirely within fog.
+_Acquisition_: This magic item can be bought from some nomadic instrument traders at a cost of roughly 750 GP. Bongos can only gain this magic through a four hour long ritual dance performed by a bard entirely within fog.

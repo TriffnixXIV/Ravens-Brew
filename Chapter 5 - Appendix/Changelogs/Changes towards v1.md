@@ -12,6 +12,7 @@
 #### [[Blocking]] & [[Shields]]
 - changed the Block Reaction to not reduce damage to 0 automatically anymore. Instead, Shields now all have an inbuilt Blocking Power, similar to a weapon's Parrying Power.
 - removed the _Free Hand_ property due to an authorial misunderstanding that led to its mistaken introduction.
+- changed the _Buckler_ to be Diminutive in size.
 #### [[Martial Training]]
 - removed _Intuitive Parry_ due to overlap with the Monk.
 - removed _Free Hand Enhancement_ following the removal of the _Free Hand_ shield property.
@@ -56,6 +57,7 @@
 #### [[Magic Items]]
 - added prices and means of creation.
 - added _Adamantine ..._, _Silvered ..._ and _Sussur ..._ as new weapon prefixes.
+- changed the _Parrying ..._ prefix to be in line with the _Sturdy Shield_.
 - changed the _Sturdy Buckler_ to _Sturdy Shield_, encompassing all Shields.
 #### [[Surgery]]
 - removed a paragraph that mentioned Proficiency and Expertise with Surgery Tools, which no longer exists.
