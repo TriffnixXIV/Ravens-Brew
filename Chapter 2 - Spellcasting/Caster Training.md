@@ -122,7 +122,9 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 
 **_Trash Becomes Treasure_**: When you cast a spell with a [[Spell Points|Spell Point]] cost of 0, you automatically [[Upcasting|upcast]] that spell by a number of [[Spell Points]] equal to your Caster Proficiency Bonus at no additional cost. Additionally, your [[Spell Limits#Casting Limit|Casting Limit]] is reduced by 3.
 
-**_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
+**_Weave Vampirism_**: When an object or creature other than you spends or loses [[Spell Points]] within 10 feet of you, you can use a Reaction to gain the following benefits:
+- a number of Temporary Hit Points equal to the number of [[Spell Points]] spent or lost.
+- a number of [[Spell Points#Temporary Spell Points|Temporary Spell Points]] equal to a third of the number of [[Spell Points]] spent or lost.
 ### Overcasting Features
 **_By Any Means_**: When you fail an [[Overcasting|Overcast]] save, you can choose to reroll the save again as often as you wish until you succeed, taking the [[Overcasting|Overcast]] damage again each time you do so.
 
