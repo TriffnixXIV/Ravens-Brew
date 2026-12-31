@@ -60,7 +60,9 @@ _Repeatable_: You can pick this feature multiple times, but only for different d
 
 **_Force of Good_**: Requires your alignment to be good. When you deal Radiant damage, that damage is increased by the number of dice you roll to determine the damage.
 
-**_Iron Will_**: You gain a bonus to your Concentration checks equal to your spellcasting ability modifier (at least 1).
+**_Iron Will_**: You have Advantage on Constitution saving throws that you make to maintain Concentration.
+
+_Note: This includes [[Overcasting|Overcast]] saves._
 
 **_Irresistible Element_**: Choose one of the following damage types: Acid, Cold, Fire, Lightning, or Thunder. Spells you cast ignore Resistance to damage of the chosen type.
 
@@ -130,15 +132,15 @@ _Repeatable_: You can pick this feature multiple times, but only for different s
 
 **_Defiance_**: Incompatible with _Limitbreaker_. You gain the following benefits:
 - When you succeed on an [[Overcasting|Overcast]] save, the [[Overcasting|Overcast]] damage you take is halved.
-- [[Overcasting|Overcast]] damage you take no longer ignores your Resistances and Immunities.
+- [[Overcasting|Overcast]] damage you take no longer ignores your Resistances, and it treats your Immunities as Resistances.
 
 **_Everyone's Problem_**: When you take [[Overcasting|Overcast]] damage, creatures within 10 feet of you have to make a Constitution saving throw against 10 or half the [[Overcasting|Overcast]] damage, whichever is higher. On a failure, they take damage equal to half the [[Overcasting|Overcast]] damage, sharing the same damage type.
-
-**_Hardened Conduits_**: You gain a bonus to your [[Overcasting|Overcast]] saves equal to your Constitution modifier (at least 1).
 
 **_Limitbreaker_**: Requires _By Any Means_. Incompatible with _Defiance_. When you fail an [[Overcasting|Overcast]] save, you can gain 1 Exhaustion level to succeed instead. Once per Long Rest, you can use this feature without gaining Exhaustion.
 
 If you are immune to Exhaustion, your Hit Point maximum decreases by an amount equal to the [[Overcasting|Overcast]] damage you took instead.
+
+**_Out With a Bang_**: When you drop to 0 Hit Points or die while [[Overcasting]], you can make the [[Overcasting|Overcast]] save regardless, and on a success, the effect of the spell or feature still goes through, as if you maintained Concentration up to the end of [[Overcasting]].
 
 **_Return on Investment_**: After successfully [[Overcasting]], you gain 1 [[Spell Points#Temporary Spell Points|Temporary Spell Point]] for every 3 [[Spell Points]] you've spent.
 

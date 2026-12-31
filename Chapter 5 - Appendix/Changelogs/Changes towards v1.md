@@ -26,6 +26,8 @@
 - changed Spell checks to only be made on-demand, such as for attack rolls, to determine a save DC, or to protect the spell against antimagic.
 - removed a passage about free out-of-combat casting from the _[[Classes#Warlock|Warlock]]_ accordingly.
 #### [[Overcasting]]
+- changed Overcasting to require Concentration.
+- changed Overcast saves to be a kind of Constitution saving throw to maintain Concentration.
 - added a third example to illustrate how overcasting multiple times in a round works.
 #### [[Caster Training]]
 - changed _Flow_ to give a bonus to Spell checks that increases with frequency of Spell Point expenditure.
@@ -35,14 +37,19 @@
 - removed _Jack Up_, because it is too potent and mechanically flat.
 - changed _Letting Go_ to give more Advantage.
 - changed _Reliable Casting_ to work universally again. It now offers to forgo the roll to take a roll of 8. Removed the incompatibility with _Volatile Casting_.
+- changed _Iron Will_ to give Advantage again. Added a note that it now also applies to Overcast saves.
 - changed _Cheapskate_ to work through inverted upcasting and for all spells.
 - added _Knack_ to automatically upcast one chosen spell.
 - removed _Money Shot_, because being able to regularly force Critical Hits is strictly better than what a Divination Wizard can offer with his Portent dice.
 - changed _Recast_ to give a free upcast instead of dramatically reducing cost.
 - added _Spam_ to make peashooter builds even more enduring.
 - changed _Trash Becomes Treasure_ to automatically upcast instead of reducing cost, which is functionally identical in this case.
-- changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
+- changed _Weave Vampirism_ to also give Temporary Spell Points.
+- changed _Defiance_ to treat Immunities as Resistances.
 - changed _Defiance_ and _Limitbreaker_ to be incompatible.
+- removed _Hardened Conduits_ due to the changes to Overcast saves.
+- changed _Limitbreaker_ to one free use per Long Rest again. Otherwise, using it gives 1 Exhaustion level now.
+- added _Out With A Bang_ to give a way to Overcast successfully while going down.
 - added _Return on Investment_ to make Overcasting more affordable.
 - changed _Hyperfocus_ to cost action economy and movement.
 #### [[Spells]]
