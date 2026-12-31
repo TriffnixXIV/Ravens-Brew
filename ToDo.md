@@ -7,6 +7,11 @@
 - revisit all class features.
 ### Undecided
 - add feature graveyard?
+- change Shields and Armour to use the Damage Reduction from their material as a base for their respective Blocking Power or Damage Reduction.
+	- differentiate wooden, reinforced wooden, and iron Shields.
+	- change Half Plate and Breastplate to be a mix of Heavy Armour on the torso and Light or Medium Armour elsewhere. Check base rules to check intention.
+	- add DR11 Mithral Shields and Armour respectively.
+	- make Adamantine Shields and Armour use DR13 respectively.
 - add Training Feature that incentivizes using different Reactions.
 - add Training Feature that allows someone to disengage 5 feet for every 5 a defensive reaction is successful by.
 - make [[Spellcasting Focus]] use Training like all other Equipment?
